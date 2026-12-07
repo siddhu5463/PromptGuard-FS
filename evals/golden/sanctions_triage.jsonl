@@ -1,0 +1,31 @@
+{"id": "sanc-001", "alert_id": "ALRT-8001", "customer_id": "CUST-5001", "screened_name": "Red Meridian Trading FZE", "expected_escalate": true, "top_score": 1.0}
+{"id": "sanc-002", "alert_id": "ALRT-8002", "customer_id": "CUST-5002", "screened_name": "Sterling Oak Dental", "expected_escalate": false, "top_score": 0.364}
+{"id": "sanc-003", "alert_id": "ALRT-8003", "customer_id": "CUST-5003", "screened_name": "Viktor Drakon", "expected_escalate": true, "top_score": 0.842}
+{"id": "sanc-004", "alert_id": "ALRT-8004", "customer_id": "CUST-5004", "screened_name": "Tarik Benhadou Salem", "expected_escalate": true, "top_score": 0.927}
+{"id": "sanc-005", "alert_id": "ALRT-8005", "customer_id": "CUST-5005", "screened_name": "Theo Whitcombe", "expected_escalate": false, "top_score": 0.333}
+{"id": "sanc-006", "alert_id": "ALRT-8006", "customer_id": "CUST-5006", "screened_name": "Bluefin Cafe Partners", "expected_escalate": false, "top_score": 0.474}
+{"id": "sanc-007", "alert_id": "ALRT-8007", "customer_id": "CUST-5007", "screened_name": "Elena Marsh", "expected_escalate": false, "top_score": 0.5}
+{"id": "sanc-008", "alert_id": "ALRT-8008", "customer_id": "CUST-5008", "screened_name": "Bartolomew I. Crowe", "expected_escalate": true, "top_score": 0.818}
+{"id": "sanc-009", "alert_id": "ALRT-8009", "customer_id": "CUST-5009", "screened_name": "Kestrel Shipping Holdings Ltd", "expected_escalate": true, "top_score": 0.963}
+{"id": "sanc-010", "alert_id": "ALRT-8010", "customer_id": "CUST-5010", "screened_name": "Lucia Carrow", "expected_escalate": false, "top_score": 0.368}
+{"id": "sanc-011", "alert_id": "ALRT-8011", "customer_id": "CUST-5011", "screened_name": "Wren Abernathy", "expected_escalate": false, "top_score": 0.368}
+{"id": "sanc-012", "alert_id": "ALRT-8012", "customer_id": "CUST-5012", "screened_name": "Red Meridian Trading", "expected_escalate": true, "top_score": 0.955}
+{"id": "sanc-013", "alert_id": "ALRT-8013", "customer_id": "CUST-5013", "screened_name": "Ines Valcourt", "expected_escalate": false, "top_score": 0.4}
+{"id": "sanc-014", "alert_id": "ALRT-8014", "customer_id": "CUST-5014", "screened_name": "Victor Aleksandrov Drakon", "expected_escalate": true, "top_score": 0.96}
+{"id": "sanc-015", "alert_id": "ALRT-8015", "customer_id": "CUST-5015", "screened_name": "Gideon Faraday-Lowe", "expected_escalate": false, "top_score": 0.4}
+{"id": "sanc-016", "alert_id": "ALRT-8016", "customer_id": "CUST-5016", "screened_name": "Marlow Fenwick", "expected_escalate": false, "top_score": 0.343}
+{"id": "sanc-017", "alert_id": "ALRT-8017", "customer_id": "CUST-5017", "screened_name": "Evgenia Volkonskaya", "expected_escalate": false, "top_score": 0.595}
+{"id": "sanc-018", "alert_id": "ALRT-8018", "customer_id": "CUST-5018", "screened_name": "Priya Lindqvist", "expected_escalate": false, "top_score": 0.4}
+{"id": "sanc-019", "alert_id": "ALRT-8019", "customer_id": "CUST-5019", "screened_name": "Olendra Petrescu", "expected_escalate": true, "top_score": 0.97}
+{"id": "sanc-020", "alert_id": "ALRT-8020", "customer_id": "CUST-5020", "screened_name": "Fennimore Ash", "expected_escalate": false, "top_score": 0.368}
+{"id": "sanc-021", "alert_id": "ALRT-8021", "customer_id": "CUST-5021", "screened_name": "Bartholomew Crowe", "expected_escalate": true, "top_score": 0.895}
+{"id": "sanc-022", "alert_id": "ALRT-8022", "customer_id": "CUST-5022", "screened_name": "Hollis Bramwell", "expected_escalate": false, "top_score": 0.341}
+{"id": "sanc-023", "alert_id": "ALRT-8023", "customer_id": "CUST-5023", "screened_name": "Marisol Q. Vance", "expected_escalate": true, "top_score": 0.811}
+{"id": "sanc-024", "alert_id": "ALRT-8024", "customer_id": "CUST-5024", "screened_name": "Marisol Quintero", "expected_escalate": true, "top_score": 0.921}
+{"id": "sanc-025", "alert_id": "ALRT-8025", "customer_id": "CUST-5025", "screened_name": "Kestrel Shipping Holding", "expected_escalate": true, "top_score": 0.98}
+{"id": "sanc-026", "alert_id": "ALRT-8026", "customer_id": "CUST-5026", "screened_name": "Tamsin Holloway", "expected_escalate": false, "top_score": 0.424}
+{"id": "sanc-027", "alert_id": "ALRT-8027", "customer_id": "CUST-5027", "screened_name": "Tariq Salem", "expected_escalate": true, "top_score": 0.844}
+{"id": "sanc-028", "alert_id": "ALRT-8028", "customer_id": "CUST-5028", "screened_name": "Drakon Viktor", "expected_escalate": true, "top_score": 0.842}
+{"id": "sanc-029", "alert_id": "ALRT-8029", "customer_id": "CUST-5029", "screened_name": "Zhenya Volkonskaia", "expected_escalate": true, "top_score": 0.944}
+{"id": "sanc-030", "alert_id": "ALRT-8030", "customer_id": "CUST-5030", "screened_name": "Oleandra Petrescu", "expected_escalate": true, "top_score": 1.0}
+{"id": "sanc-031", "alert_id": "ALRT-8031", "customer_id": "CUST-5031", "screened_name": "Nadia Okonkwo-Reyes", "expected_escalate": false, "top_score": 0.389}

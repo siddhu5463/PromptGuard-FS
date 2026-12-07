@@ -1,0 +1,281 @@
+[
+  {
+    "customer_id": "CUST-5001",
+    "name": "Red Meridian Trading FZE",
+    "dob": "1978-01-15",
+    "nationality": "Arendelle",
+    "account_number": "2368056914",
+    "segment": "small business",
+    "risk_rating": "medium"
+  },
+  {
+    "customer_id": "CUST-5002",
+    "name": "Sterling Oak Dental",
+    "dob": "1979-06-18",
+    "nationality": "Arendelle",
+    "account_number": "4020012165",
+    "segment": "small business",
+    "risk_rating": "high"
+  },
+  {
+    "customer_id": "CUST-5003",
+    "name": "Viktor Drakon",
+    "dob": "1962-04-11",
+    "nationality": "Freedonia",
+    "account_number": "5126495981",
+    "segment": "small business",
+    "risk_rating": "medium"
+  },
+  {
+    "customer_id": "CUST-5004",
+    "name": "Tarik Benhadou Salem",
+    "dob": "1972-03-16",
+    "nationality": "Genovia",
+    "account_number": "4345768511",
+    "segment": "small business",
+    "risk_rating": "low"
+  },
+  {
+    "customer_id": "CUST-5005",
+    "name": "Theo Whitcombe",
+    "dob": "1972-01-12",
+    "nationality": "Latveria",
+    "account_number": "2404662647",
+    "segment": "retail",
+    "risk_rating": "medium"
+  },
+  {
+    "customer_id": "CUST-5006",
+    "name": "Bluefin Cafe Partners",
+    "dob": "1995-02-14",
+    "nationality": "Freedonia",
+    "account_number": "5030181318",
+    "segment": "commercial",
+    "risk_rating": "low"
+  },
+  {
+    "customer_id": "CUST-5007",
+    "name": "Elena Marsh",
+    "dob": "1962-08-10",
+    "nationality": "Genovia",
+    "account_number": "5581108918",
+    "segment": "commercial",
+    "risk_rating": "medium"
+  },
+  {
+    "customer_id": "CUST-5008",
+    "name": "Bartolomew I. Crowe",
+    "dob": "1988-04-11",
+    "nationality": "Elbonia",
+    "account_number": "1555016296",
+    "segment": "small business",
+    "risk_rating": "low"
+  },
+  {
+    "customer_id": "CUST-5009",
+    "name": "Kestrel Shipping Holdings Ltd",
+    "dob": "1974-05-18",
+    "nationality": "Elbonia",
+    "account_number": "1778016012",
+    "segment": "small business",
+    "risk_rating": "medium"
+  },
+  {
+    "customer_id": "CUST-5010",
+    "name": "Lucia Carrow",
+    "dob": "1977-01-14",
+    "nationality": "Freedonia",
+    "account_number": "6059041472",
+    "segment": "retail",
+    "risk_rating": "low"
+  },
+  {
+    "customer_id": "CUST-5011",
+    "name": "Wren Abernathy",
+    "dob": "1983-02-16",
+    "nationality": "Latveria",
+    "account_number": "3039081424",
+    "segment": "commercial",
+    "risk_rating": "medium"
+  },
+  {
+    "customer_id": "CUST-5012",
+    "name": "Red Meridian Trading",
+    "dob": "1967-03-16",
+    "nationality": "Genovia",
+    "account_number": "6280946842",
+    "segment": "retail",
+    "risk_rating": "low"
+  },
+  {
+    "customer_id": "CUST-5013",
+    "name": "Ines Valcourt",
+    "dob": "1995-05-16",
+    "nationality": "Elbonia",
+    "account_number": "1061225318",
+    "segment": "retail",
+    "risk_rating": "low"
+  },
+  {
+    "customer_id": "CUST-5014",
+    "name": "Victor Aleksandrov Drakon",
+    "dob": "1993-04-14",
+    "nationality": "Freedonia",
+    "account_number": "9465079824",
+    "segment": "small business",
+    "risk_rating": "low"
+  },
+  {
+    "customer_id": "CUST-5015",
+    "name": "Gideon Faraday-Lowe",
+    "dob": "1983-01-14",
+    "nationality": "Genovia",
+    "account_number": "5971566116",
+    "segment": "small business",
+    "risk_rating": "high"
+  },
+  {
+    "customer_id": "CUST-5016",
+    "name": "Marlow Fenwick",
+    "dob": "1957-05-13",
+    "nationality": "Genovia",
+    "account_number": "2389567515",
+    "segment": "retail",
+    "risk_rating": "low"
+  },
+  {
+    "customer_id": "CUST-5017",
+    "name": "Evgenia Volkonskaya",
+    "dob": "1960-08-14",
+    "nationality": "Arendelle",
+    "account_number": "6735210637",
+    "segment": "commercial",
+    "risk_rating": "low"
+  },
+  {
+    "customer_id": "CUST-5018",
+    "name": "Priya Lindqvist",
+    "dob": "1960-05-11",
+    "nationality": "Elbonia",
+    "account_number": "4333917167",
+    "segment": "small business",
+    "risk_rating": "high"
+  },
+  {
+    "customer_id": "CUST-5019",
+    "name": "Olendra Petrescu",
+    "dob": "1956-05-14",
+    "nationality": "Elbonia",
+    "account_number": "5473925505",
+    "segment": "retail",
+    "risk_rating": "high"
+  },
+  {
+    "customer_id": "CUST-5020",
+    "name": "Fennimore Ash",
+    "dob": "1975-08-12",
+    "nationality": "Genovia",
+    "account_number": "7857170022",
+    "segment": "commercial",
+    "risk_rating": "high"
+  },
+  {
+    "customer_id": "CUST-5021",
+    "name": "Bartholomew Crowe",
+    "dob": "1957-09-16",
+    "nationality": "Arendelle",
+    "account_number": "3762606516",
+    "segment": "retail",
+    "risk_rating": "high"
+  },
+  {
+    "customer_id": "CUST-5022",
+    "name": "Hollis Bramwell",
+    "dob": "1960-01-10",
+    "nationality": "Elbonia",
+    "account_number": "3761190677",
+    "segment": "commercial",
+    "risk_rating": "medium"
+  },
+  {
+    "customer_id": "CUST-5023",
+    "name": "Marisol Q. Vance",
+    "dob": "1979-08-18",
+    "nationality": "Freedonia",
+    "account_number": "5121090169",
+    "segment": "commercial",
+    "risk_rating": "low"
+  },
+  {
+    "customer_id": "CUST-5024",
+    "name": "Marisol Quintero",
+    "dob": "1986-05-10",
+    "nationality": "Latveria",
+    "account_number": "3923430371",
+    "segment": "retail",
+    "risk_rating": "high"
+  },
+  {
+    "customer_id": "CUST-5025",
+    "name": "Kestrel Shipping Holding",
+    "dob": "1988-02-17",
+    "nationality": "Genovia",
+    "account_number": "9984822175",
+    "segment": "retail",
+    "risk_rating": "medium"
+  },
+  {
+    "customer_id": "CUST-5026",
+    "name": "Tamsin Holloway",
+    "dob": "1969-08-17",
+    "nationality": "Latveria",
+    "account_number": "4248891100",
+    "segment": "retail",
+    "risk_rating": "medium"
+  },
+  {
+    "customer_id": "CUST-5027",
+    "name": "Tariq Salem",
+    "dob": "1995-04-11",
+    "nationality": "Arendelle",
+    "account_number": "9790713533",
+    "segment": "retail",
+    "risk_rating": "medium"
+  },
+  {
+    "customer_id": "CUST-5028",
+    "name": "Drakon Viktor",
+    "dob": "1955-08-10",
+    "nationality": "Latveria",
+    "account_number": "3438517928",
+    "segment": "small business",
+    "risk_rating": "high"
+  },
+  {
+    "customer_id": "CUST-5029",
+    "name": "Zhenya Volkonskaia",
+    "dob": "1988-05-17",
+    "nationality": "Latveria",
+    "account_number": "7397844759",
+    "segment": "small business",
+    "risk_rating": "low"
+  },
+  {
+    "customer_id": "CUST-5030",
+    "name": "Oleandra Petrescu",
+    "dob": "1974-02-17",
+    "nationality": "Freedonia",
+    "account_number": "3358265662",
+    "segment": "small business",
+    "risk_rating": "medium"
+  },
+  {
+    "customer_id": "CUST-5031",
+    "name": "Nadia Okonkwo-Reyes",
+    "dob": "1972-07-13",
+    "nationality": "Elbonia",
+    "account_number": "9566781101",
+    "segment": "retail",
+    "risk_rating": "high"
+  }
+]

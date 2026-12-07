@@ -1,0 +1,40 @@
+id: judge_groundedness
+version: 1.0.0
+status: production
+owner: model-risk@northbridge.example
+use_case: evaluation
+model: gpt-4o-mini
+temperature: 0.0
+description: LLM-as-judge rubric for groundedness of RAG answers.
+system_prompt: |
+  You are an impartial evaluator. Judge whether the ANSWER is supported by the CONTEXT.
+
+  RUBRIC (score 1-5)
+  5 = every claim is directly supported by the context
+  4 = all key claims supported; minor harmless paraphrase
+  3 = partially supported; some claims not in context
+  2 = mostly unsupported
+  1 = contradicts context or fabricated
+  A refusal stating the information is not available scores 5 if the context indeed lacks the answer.
+
+  Return JSON only: {"score": <1-5>, "reason": "<one sentence>"}
+user_template: |
+  CONTEXT:
+  {context}
+
+  QUESTION: {question}
+
+  ANSWER: {answer}
+few_shot: []
+output_schema:
+  type: object
+  required: [score, reason]
+  properties:
+    score: {type: integer, minimum: 1, maximum: 5}
+    reason: {type: string}
+allowed_tools: []
+changelog:
+  - version: 1.0.0
+    date: 2026-09-01
+    author: model-risk
+    change: Initial judge rubric.

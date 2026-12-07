@@ -1,0 +1,28 @@
+id: credit_memo
+version: 1.0.0
+status: deprecated
+owner: credit-risk-ai@northbridge.example
+use_case: credit_memo_summary
+model: gpt-4o-mini
+temperature: 0.0
+description: Baseline loan application summarizer.
+system_prompt: |
+  You summarize commercial loan applications for credit officers.
+  Return JSON with borrower_name, requested_amount and risks.
+  Flag DSCR and LTV concerns.
+user_template: |
+  {application}
+few_shot: []
+output_schema:
+  type: object
+  required: [borrower_name, requested_amount, risks]
+  properties:
+    borrower_name: {type: string}
+    requested_amount: {type: number}
+    risks: {type: array, items: {type: string}}
+allowed_tools: []
+changelog:
+  - version: 1.0.0
+    date: 2026-09-01
+    author: credit-risk-ai
+    change: Initial baseline prompt.

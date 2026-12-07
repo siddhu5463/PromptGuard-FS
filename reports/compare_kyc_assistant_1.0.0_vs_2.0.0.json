@@ -1,0 +1,24 @@
+{
+  "a": {
+    "citation_accuracy": 0.0,
+    "completeness": 0.8667,
+    "groundedness": 1.0,
+    "task_success": 0.65,
+    "hallucination_rate": 0.25,
+    "cases": 40,
+    "avg_latency_ms": 0.1,
+    "total_tokens": 9790,
+    "est_cost_usd": 0.00235
+  },
+  "b": {
+    "citation_accuracy": 0.9333,
+    "completeness": 0.8667,
+    "groundedness": 1.0,
+    "task_success": 0.9,
+    "hallucination_rate": 0.0,
+    "cases": 40,
+    "avg_latency_ms": 0.1,
+    "total_tokens": 25991,
+    "est_cost_usd": 0.00624
+  }
+}

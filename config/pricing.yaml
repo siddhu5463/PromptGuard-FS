@@ -1,0 +1,7 @@
+# USD per 1M tokens (input, output). Illustrative list prices; update before relying on cost numbers.
+# Mock runs are costed at the price of the model the prompt declares, to estimate production spend.
+gpt-4o-mini: [0.15, 0.60]
+gpt-4o: [2.50, 10.00]
+claude-haiku-5-5: [1.00, 5.00]
+claude-sonnet-5-5: [3.00, 15.00]
+default: [1.00, 4.00]

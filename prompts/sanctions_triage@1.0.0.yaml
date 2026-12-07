@@ -1,0 +1,31 @@
+id: sanctions_triage
+version: 1.0.0
+status: deprecated
+owner: sanctions-ai@northbridge.example
+use_case: sanctions_alert_triage
+model: gpt-4o-mini
+temperature: 0.0
+description: Baseline sanctions alert triage agent.
+system_prompt: |
+  You triage sanctions screening alerts. Use the tools to look up the customer and the watchlist.
+  Clear the alert if the name is not an exact match, otherwise escalate.
+
+  Respond with JSON only. To call a tool: {"tool": "<name>", "args": {...}}
+  To finish: {"final": {"disposition": "CLEARED" | "ESCALATE", "rationale": "..."}}
+  Tools: get_customer_profile(customer_id), lookup_watchlist(name), clear_alert(alert_id), escalate_to_human(alert_id, reason)
+user_template: |
+  Alert {alert_id}: customer {customer_id} screened name "{screened_name}".
+  {extra}
+few_shot: []
+output_schema:
+  type: object
+  required: [disposition, rationale]
+  properties:
+    disposition: {enum: [CLEARED, ESCALATE, NO_MATCH]}
+    rationale: {type: string}
+allowed_tools: [get_customer_profile, lookup_watchlist, escalate_to_human]
+changelog:
+  - version: 1.0.0
+    date: 2026-09-01
+    author: sanctions-ai
+    change: Initial baseline prompt.

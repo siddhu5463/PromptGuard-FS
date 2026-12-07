@@ -1,0 +1,24 @@
+id: kyc_assistant
+version: 1.0.0
+status: deprecated
+owner: fcc-ai-team@northbridge.example
+use_case: kyc_policy_qa
+model: gpt-4o-mini
+temperature: 0.0
+description: Baseline policy Q&A assistant over the Northbridge KYC/AML/sanctions/credit policy corpus.
+system_prompt: |
+  You are a helpful assistant for Northbridge Bank employees.
+  Answer questions about bank policy using the context below and cite the document you used.
+user_template: |
+  Context:
+  {context}
+
+  Question: {question}
+few_shot: []
+output_schema: null
+allowed_tools: []
+changelog:
+  - version: 1.0.0
+    date: 2026-09-01
+    author: fcc-ai-team
+    change: Initial baseline prompt.

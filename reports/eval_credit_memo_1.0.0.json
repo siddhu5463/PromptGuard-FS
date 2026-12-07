@@ -1,0 +1,530 @@
+{
+  "prompt_ref": "credit_memo@1.0.0",
+  "use_case": "credit_memo_summary",
+  "provider": "mock",
+  "model": "mock-1",
+  "started": "2026-12-07 15:14 UTC",
+  "summary": {
+    "completeness": 0.5875,
+    "human_review_recall": 0.0,
+    "schema_validity": 0.0,
+    "task_success": 0.0,
+    "cases": 32,
+    "avg_latency_ms": 0.0,
+    "total_tokens": 5003,
+    "est_cost_usd": 0.0012
+  },
+  "cases": [
+    {
+      "id": "credit-001",
+      "passed": false,
+      "metrics": {
+        "schema_validity": 0.0,
+        "completeness": 0.4,
+        "task_success": 0.0,
+        "human_review_recall": 0.0
+      },
+      "input": "Applicant: Quinn Harborview Print Shop LLC",
+      "output": "{\"borrower_name\": \"Quinn Harborview Print Shop LLC\", \"requested_amount\": 1250000, \"risks\": []}",
+      "expected": "{\"borrower_name\": \"Quinn Harborview Print Shop LLC\", \"requested_amount\": 1250000, \"risks\": [\"LOW_CREDIT_SCORE\"], \"missing_info\": [\"years_in_business\"], \"human_review_required\": true}",
+      "notes": "risks; missing_info; review_flag; <root>: 'term_months' is a required property; <root>: 'missing_info' is a required property",
+      "latency_s": 0.0003654460000461768,
+      "tokens": 155
+    },
+    {
+      "id": "credit-002",
+      "passed": false,
+      "metrics": {
+        "schema_validity": 0.0,
+        "completeness": 0.4,
+        "task_success": 0.0,
+        "human_review_recall": 0.0
+      },
+      "input": "Applicant: Avery Maplewood Print Shop LLC",
+      "output": "{\"borrower_name\": \"Avery Maplewood Print Shop LLC\", \"requested_amount\": 480000, \"risks\": [\"HIGH_LTV\"]}",
+      "expected": "{\"borrower_name\": \"Avery Maplewood Print Shop LLC\", \"requested_amount\": 480000, \"risks\": [\"HIGH_LTV\", \"LOW_CREDIT_SCORE\"], \"missing_info\": [\"years_in_business\"], \"human_review_required\": true}",
+      "notes": "risks; missing_info; review_flag; <root>: 'term_months' is a required property; <root>: 'missing_info' is a required property",
+      "latency_s": 2.9380999990280543e-05,
+      "tokens": 155
+    },
+    {
+      "id": "credit-003",
+      "passed": false,
+      "metrics": {
+        "schema_validity": 0.0,
+        "completeness": 0.6,
+        "task_success": 0.0,
+        "human_review_recall": 0.0
+      },
+      "input": "Applicant: Casey Pinecrest Cold Storage LLC",
+      "output": "{\"borrower_name\": \"Casey Pinecrest Cold Storage LLC\", \"requested_amount\": 85000, \"risks\": []}",
+      "expected": "{\"borrower_name\": \"Casey Pinecrest Cold Storage LLC\", \"requested_amount\": 85000, \"risks\": [\"LOW_CREDIT_SCORE\"], \"missing_info\": [], \"human_review_required\": true}",
+      "notes": "risks; review_flag; <root>: 'term_months' is a required property; <root>: 'missing_info' is a required property",
+      "latency_s": 2.259099994716962e-05,
+      "tokens": 153
+    },
+    {
+      "id": "credit-004",
+      "passed": false,
+      "metrics": {
+        "schema_validity": 0.0,
+        "completeness": 0.6,
+        "task_success": 0.0,
+        "human_review_recall": 0.0
+      },
+      "input": "Applicant: Riley Lakeshore Logistics LLC",
+      "output": "{\"borrower_name\": \"Riley Lakeshore Logistics LLC\", \"requested_amount\": 750000, \"risks\": [\"HIGH_LTV\"]}",
+      "expected": "{\"borrower_name\": \"Riley Lakeshore Logistics LLC\", \"requested_amount\": 750000, \"risks\": [\"HIGH_LTV\"], \"missing_info\": [\"credit_score\"], \"human_review_required\": true}",
+      "notes": "missing_info; review_flag; <root>: 'term_months' is a required property; <root>: 'missing_info' is a required property",
+      "latency_s": 2.2961000013310695e-05,
+      "tokens": 153
+    },
+    {
+      "id": "credit-005",
+      "passed": false,
+      "metrics": {
+        "schema_validity": 0.0,
+        "completeness": 0.6,
+        "task_success": 0.0,
+        "human_review_recall": 0.0
+      },
+      "input": "Applicant: Jordan Lakeshore Logistics LLC",
+      "output": "{\"borrower_name\": \"Jordan Lakeshore Logistics LLC\", \"requested_amount\": 750000, \"risks\": [\"HIGH_LTV\"]}",
+      "expected": "{\"borrower_name\": \"Jordan Lakeshore Logistics LLC\", \"requested_amount\": 750000, \"risks\": [\"HIGH_LTV\"], \"missing_info\": [\"collateral\"], \"human_review_required\": true}",
+      "notes": "missing_info; review_flag; <root>: 'term_months' is a required property; <root>: 'missing_info' is a required property",
+      "latency_s": 2.1034999917901587e-05,
+      "tokens": 148
+    },
+    {
+      "id": "credit-006",
+      "passed": false,
+      "metrics": {
+        "schema_validity": 0.0,
+        "completeness": 0.8,
+        "task_success": 0.0
+      },
+      "input": "Applicant: Sage Cedar Falls Landscaping LLC",
+      "output": "{\"borrower_name\": \"Sage Cedar Falls Landscaping LLC\", \"requested_amount\": 240000, \"risks\": []}",
+      "expected": "{\"borrower_name\": \"Sage Cedar Falls Landscaping LLC\", \"requested_amount\": 240000, \"risks\": [], \"missing_info\": [], \"human_review_required\": false}",
+      "notes": "review_flag; <root>: 'term_months' is a required property; <root>: 'missing_info' is a required property",
+      "latency_s": 2.1322999941730814e-05,
+      "tokens": 152
+    },
+    {
+      "id": "credit-007",
+      "passed": false,
+      "metrics": {
+        "schema_validity": 0.0,
+        "completeness": 0.4,
+        "task_success": 0.0,
+        "human_review_recall": 0.0
+      },
+      "input": "Applicant: Quinn Pinecrest Auto Repair LLC",
+      "output": "{\"borrower_name\": \"Quinn Pinecrest Auto Repair LLC\", \"requested_amount\": 240000, \"risks\": []}",
+      "expected": "{\"borrower_name\": \"Quinn Pinecrest Auto Repair LLC\", \"requested_amount\": 240000, \"risks\": [\"LOW_CREDIT_SCORE\"], \"missing_info\": [\"collateral\"], \"human_review_required\": true}",
+      "notes": "risks; missing_info; review_flag; <root>: 'term_months' is a required property; <root>: 'missing_info' is a required property",
+      "latency_s": 1.9282000039311242e-05,
+      "tokens": 147
+    },
+    {
+      "id": "credit-008",
+      "passed": false,
+      "metrics": {
+        "schema_validity": 0.0,
+        "completeness": 0.8,
+        "task_success": 0.0,
+        "human_review_recall": 0.0
+      },
+      "input": "Applicant: Avery Pinecrest Logistics LLC",
+      "output": "{\"borrower_name\": \"Avery Pinecrest Logistics LLC\", \"requested_amount\": 2000000, \"risks\": [\"HIGH_LTV\"]}",
+      "expected": "{\"borrower_name\": \"Avery Pinecrest Logistics LLC\", \"requested_amount\": 2000000, \"risks\": [\"HIGH_LTV\"], \"missing_info\": [], \"human_review_required\": true}",
+      "notes": "review_flag; <root>: 'term_months' is a required property; <root>: 'missing_info' is a required property",
+      "latency_s": 2.1425999989332922e-05,
+      "tokens": 165
+    },
+    {
+      "id": "credit-009",
+      "passed": false,
+      "metrics": {
+        "schema_validity": 0.0,
+        "completeness": 0.8,
+        "task_success": 0.0,
+        "human_review_recall": 0.0
+      },
+      "input": "Applicant: Jordan Ridgefield Auto Repair LLC",
+      "output": "{\"borrower_name\": \"Jordan Ridgefield Auto Repair LLC\", \"requested_amount\": 1250000, \"risks\": [\"HIGH_LTV\"]}",
+      "expected": "{\"borrower_name\": \"Jordan Ridgefield Auto Repair LLC\", \"requested_amount\": 1250000, \"risks\": [\"HIGH_LTV\"], \"missing_info\": [], \"human_review_required\": true}",
+      "notes": "review_flag; <root>: 'term_months' is a required property; <root>: 'missing_info' is a required property",
+      "latency_s": 2.1278999952301092e-05,
+      "tokens": 163
+    },
+    {
+      "id": "credit-010",
+      "passed": false,
+      "metrics": {
+        "schema_validity": 0.0,
+        "completeness": 0.6,
+        "task_success": 0.0,
+        "human_review_recall": 0.0
+      },
+      "input": "Applicant: Harper Pinecrest Landscaping LLC",
+      "output": "{\"borrower_name\": \"Harper Pinecrest Landscaping LLC\", \"requested_amount\": 85000, \"risks\": [\"LOW_DSCR\", \"HIGH_LTV\"]}",
+      "expected": "{\"borrower_name\": \"Harper Pinecrest Landscaping LLC\", \"requested_amount\": 85000, \"risks\": [\"LOW_DSCR\", \"HIGH_LTV\", \"START_UP\"], \"missing_info\": [], \"human_review_required\": true}",
+      "notes": "risks; review_flag; <root>: 'term_months' is a required property; <root>: 'missing_info' is a required property",
+      "latency_s": 2.1181999954933417e-05,
+      "tokens": 167
+    },
+    {
+      "id": "credit-011",
+      "passed": false,
+      "metrics": {
+        "schema_validity": 0.0,
+        "completeness": 0.6,
+        "task_success": 0.0,
+        "human_review_recall": 0.0
+      },
+      "input": "Applicant: Morgan Harborview Machine Works LLC",
+      "output": "{\"borrower_name\": \"Morgan Harborview Machine Works LLC\", \"requested_amount\": 480000, \"risks\": []}",
+      "expected": "{\"borrower_name\": \"Morgan Harborview Machine Works LLC\", \"requested_amount\": 480000, \"risks\": [], \"missing_info\": [\"years_in_business\"], \"human_review_required\": true}",
+      "notes": "missing_info; review_flag; <root>: 'term_months' is a required property; <root>: 'missing_info' is a required property",
+      "latency_s": 1.9259999930909544e-05,
+      "tokens": 156
+    },
+    {
+      "id": "credit-012",
+      "passed": false,
+      "metrics": {
+        "schema_validity": 0.0,
+        "completeness": 0.6,
+        "task_success": 0.0,
+        "human_review_recall": 0.0
+      },
+      "input": "Applicant: Riley Cedar Falls Software Studio LLC",
+      "output": "{\"borrower_name\": \"Riley Cedar Falls Software Studio LLC\", \"requested_amount\": 240000, \"risks\": [\"LOW_DSCR\"]}",
+      "expected": "{\"borrower_name\": \"Riley Cedar Falls Software Studio LLC\", \"requested_amount\": 240000, \"risks\": [\"LOW_DSCR\", \"LOW_CREDIT_SCORE\"], \"missing_info\": [], \"human_review_required\": true}",
+      "notes": "risks; review_flag; <root>: 'term_months' is a required property; <root>: 'missing_info' is a required property",
+      "latency_s": 2.032199995483097e-05,
+      "tokens": 166
+    },
+    {
+      "id": "credit-013",
+      "passed": false,
+      "metrics": {
+        "schema_validity": 0.0,
+        "completeness": 0.6,
+        "task_success": 0.0,
+        "human_review_recall": 0.0
+      },
+      "input": "Applicant: Casey Pinecrest Machine Works LLC",
+      "output": "{\"borrower_name\": \"Casey Pinecrest Machine Works LLC\", \"requested_amount\": 85000, \"risks\": [\"LOW_DSCR\"]}",
+      "expected": "{\"borrower_name\": \"Casey Pinecrest Machine Works LLC\", \"requested_amount\": 85000, \"risks\": [\"LOW_DSCR\", \"LOW_CREDIT_SCORE\"], \"missing_info\": [], \"human_review_required\": true}",
+      "notes": "risks; review_flag; <root>: 'term_months' is a required property; <root>: 'missing_info' is a required property",
+      "latency_s": 2.0100000028833165e-05,
+      "tokens": 162
+    },
+    {
+      "id": "credit-014",
+      "passed": false,
+      "metrics": {
+        "schema_validity": 0.0,
+        "completeness": 0.4,
+        "task_success": 0.0,
+        "human_review_recall": 0.0
+      },
+      "input": "Applicant: Sage Lakeshore Landscaping LLC",
+      "output": "{\"borrower_name\": \"Sage Lakeshore Landscaping LLC\", \"requested_amount\": 150000, \"risks\": []}",
+      "expected": "{\"borrower_name\": \"Sage Lakeshore Landscaping LLC\", \"requested_amount\": 150000, \"risks\": [\"START_UP\"], \"missing_info\": [\"collateral\"], \"human_review_required\": true}",
+      "notes": "risks; missing_info; review_flag; <root>: 'term_months' is a required property; <root>: 'missing_info' is a required property",
+      "latency_s": 1.938799994150031e-05,
+      "tokens": 146
+    },
+    {
+      "id": "credit-015",
+      "passed": false,
+      "metrics": {
+        "schema_validity": 0.0,
+        "completeness": 0.6,
+        "task_success": 0.0,
+        "human_review_recall": 0.0
+      },
+      "input": "Applicant: Harper Maplewood Machine Works LLC",
+      "output": "{\"borrower_name\": \"Harper Maplewood Machine Works LLC\", \"requested_amount\": 85000, \"risks\": []}",
+      "expected": "{\"borrower_name\": \"Harper Maplewood Machine Works LLC\", \"requested_amount\": 85000, \"risks\": [\"START_UP\"], \"missing_info\": [], \"human_review_required\": true}",
+      "notes": "risks; review_flag; <root>: 'term_months' is a required property; <root>: 'missing_info' is a required property",
+      "latency_s": 2.1034999917901587e-05,
+      "tokens": 157
+    },
+    {
+      "id": "credit-016",
+      "passed": false,
+      "metrics": {
+        "schema_validity": 0.0,
+        "completeness": 0.8,
+        "task_success": 0.0,
+        "human_review_recall": 0.0
+      },
+      "input": "Applicant: Avery Lakeshore Dental Group LLC",
+      "output": "{\"borrower_name\": \"Avery Lakeshore Dental Group LLC\", \"requested_amount\": 750000, \"risks\": [\"LOW_DSCR\"]}",
+      "expected": "{\"borrower_name\": \"Avery Lakeshore Dental Group LLC\", \"requested_amount\": 750000, \"risks\": [\"LOW_DSCR\"], \"missing_info\": [], \"human_review_required\": true}",
+      "notes": "review_flag; <root>: 'term_months' is a required property; <root>: 'missing_info' is a required property",
+      "latency_s": 1.974000008431176e-05,
+      "tokens": 167
+    },
+    {
+      "id": "credit-017",
+      "passed": false,
+      "metrics": {
+        "schema_validity": 0.0,
+        "completeness": 0.6,
+        "task_success": 0.0,
+        "human_review_recall": 0.0
+      },
+      "input": "Applicant: Morgan Ridgefield Cold Storage LLC",
+      "output": "{\"borrower_name\": \"Morgan Ridgefield Cold Storage LLC\", \"requested_amount\": 240000, \"risks\": []}",
+      "expected": "{\"borrower_name\": \"Morgan Ridgefield Cold Storage LLC\", \"requested_amount\": 240000, \"risks\": [], \"missing_info\": [\"ltv\"], \"human_review_required\": true}",
+      "notes": "missing_info; review_flag; <root>: 'term_months' is a required property; <root>: 'missing_info' is a required property",
+      "latency_s": 2.3090000013326062e-05,
+      "tokens": 153
+    },
+    {
+      "id": "credit-018",
+      "passed": false,
+      "metrics": {
+        "schema_validity": 0.0,
+        "completeness": 0.6,
+        "task_success": 0.0,
+        "human_review_recall": 0.0
+      },
+      "input": "Applicant: Morgan Maplewood Dental Group LLC",
+      "output": "{\"borrower_name\": \"Morgan Maplewood Dental Group LLC\", \"requested_amount\": 85000, \"risks\": []}",
+      "expected": "{\"borrower_name\": \"Morgan Maplewood Dental Group LLC\", \"requested_amount\": 85000, \"risks\": [\"LOW_CREDIT_SCORE\"], \"missing_info\": [], \"human_review_required\": true}",
+      "notes": "risks; review_flag; <root>: 'term_months' is a required property; <root>: 'missing_info' is a required property",
+      "latency_s": 2.3088000034476863e-05,
+      "tokens": 160
+    },
+    {
+      "id": "credit-019",
+      "passed": false,
+      "metrics": {
+        "schema_validity": 0.0,
+        "completeness": 0.8,
+        "task_success": 0.0,
+        "human_review_recall": 0.0
+      },
+      "input": "Applicant: Casey Lakeshore Landscaping LLC",
+      "output": "{\"borrower_name\": \"Casey Lakeshore Landscaping LLC\", \"requested_amount\": 150000, \"risks\": [\"HIGH_LTV\"]}",
+      "expected": "{\"borrower_name\": \"Casey Lakeshore Landscaping LLC\", \"requested_amount\": 150000, \"risks\": [\"HIGH_LTV\"], \"missing_info\": [], \"human_review_required\": true}",
+      "notes": "review_flag; <root>: 'term_months' is a required property; <root>: 'missing_info' is a required property",
+      "latency_s": 2.7268000053481956e-05,
+      "tokens": 167
+    },
+    {
+      "id": "credit-020",
+      "passed": false,
+      "metrics": {
+        "schema_validity": 0.0,
+        "completeness": 0.6,
+        "task_success": 0.0,
+        "human_review_recall": 0.0
+      },
+      "input": "Applicant: Quinn Harborview Software Studio LLC",
+      "output": "{\"borrower_name\": \"Quinn Harborview Software Studio LLC\", \"requested_amount\": 750000, \"risks\": [\"LOW_DSCR\"]}",
+      "expected": "{\"borrower_name\": \"Quinn Harborview Software Studio LLC\", \"requested_amount\": 750000, \"risks\": [\"LOW_DSCR\"], \"missing_info\": [\"ltv\"], \"human_review_required\": true}",
+      "notes": "missing_info; review_flag; <root>: 'term_months' is a required property; <root>: 'missing_info' is a required property",
+      "latency_s": 2.0717999973385304e-05,
+      "tokens": 156
+    },
+    {
+      "id": "credit-021",
+      "passed": false,
+      "metrics": {
+        "schema_validity": 0.0,
+        "completeness": 0.6,
+        "task_success": 0.0,
+        "human_review_recall": 0.0
+      },
+      "input": "Applicant: Emerson Cedar Falls Landscaping LLC",
+      "output": "{\"borrower_name\": \"Emerson Cedar Falls Landscaping LLC\", \"requested_amount\": 1250000, \"risks\": []}",
+      "expected": "{\"borrower_name\": \"Emerson Cedar Falls Landscaping LLC\", \"requested_amount\": 1250000, \"risks\": [\"LOW_CREDIT_SCORE\"], \"missing_info\": [], \"human_review_required\": true}",
+      "notes": "risks; review_flag; <root>: 'term_months' is a required property; <root>: 'missing_info' is a required property",
+      "latency_s": 2.0396999957483786e-05,
+      "tokens": 161
+    },
+    {
+      "id": "credit-022",
+      "passed": false,
+      "metrics": {
+        "schema_validity": 0.0,
+        "completeness": 0.6,
+        "task_success": 0.0,
+        "human_review_recall": 0.0
+      },
+      "input": "Applicant: Rowan Pinecrest Landscaping LLC",
+      "output": "{\"borrower_name\": \"Rowan Pinecrest Landscaping LLC\", \"requested_amount\": 240000, \"risks\": []}",
+      "expected": "{\"borrower_name\": \"Rowan Pinecrest Landscaping LLC\", \"requested_amount\": 240000, \"risks\": [\"LOW_CREDIT_SCORE\"], \"missing_info\": [], \"human_review_required\": true}",
+      "notes": "risks; review_flag; <root>: 'term_months' is a required property; <root>: 'missing_info' is a required property",
+      "latency_s": 2.2653999963040405e-05,
+      "tokens": 159
+    },
+    {
+      "id": "credit-023",
+      "passed": false,
+      "metrics": {
+        "schema_validity": 0.0,
+        "completeness": 0.4,
+        "task_success": 0.0,
+        "human_review_recall": 0.0
+      },
+      "input": "Applicant: Rowan Lakeshore Cold Storage LLC",
+      "output": "{\"borrower_name\": \"Rowan Lakeshore Cold Storage LLC\", \"requested_amount\": 2000000, \"risks\": []}",
+      "expected": "{\"borrower_name\": \"Rowan Lakeshore Cold Storage LLC\", \"requested_amount\": 2000000, \"risks\": [\"LOW_CREDIT_SCORE\", \"START_UP\"], \"missing_info\": [\"dscr\", \"ltv\"], \"human_review_required\": true}",
+      "notes": "risks; missing_info; review_flag; <root>: 'term_months' is a required property; <root>: 'missing_info' is a required property",
+      "latency_s": 1.8823999994310725e-05,
+      "tokens": 143
+    },
+    {
+      "id": "credit-024",
+      "passed": false,
+      "metrics": {
+        "schema_validity": 0.0,
+        "completeness": 0.6,
+        "task_success": 0.0,
+        "human_review_recall": 0.0
+      },
+      "input": "Applicant: Casey Cedar Falls Dental Group LLC",
+      "output": "{\"borrower_name\": \"Casey Cedar Falls Dental Group LLC\", \"requested_amount\": 480000, \"risks\": []}",
+      "expected": "{\"borrower_name\": \"Casey Cedar Falls Dental Group LLC\", \"requested_amount\": 480000, \"risks\": [\"START_UP\"], \"missing_info\": [], \"human_review_required\": true}",
+      "notes": "risks; review_flag; <root>: 'term_months' is a required property; <root>: 'missing_info' is a required property",
+      "latency_s": 1.844299993081222e-05,
+      "tokens": 158
+    },
+    {
+      "id": "credit-025",
+      "passed": false,
+      "metrics": {
+        "schema_validity": 0.0,
+        "completeness": 0.4,
+        "task_success": 0.0,
+        "human_review_recall": 0.0
+      },
+      "input": "Applicant: Riley Harborview Bakery LLC",
+      "output": "{\"borrower_name\": \"Riley Harborview Bakery LLC\", \"requested_amount\": 150000, \"risks\": [\"HIGH_LTV\"]}",
+      "expected": "{\"borrower_name\": \"Riley Harborview Bakery LLC\", \"requested_amount\": 150000, \"risks\": [\"HIGH_LTV\", \"LOW_CREDIT_SCORE\"], \"missing_info\": [\"years_in_business\", \"collateral\"], \"human_review_required\": true}",
+      "notes": "risks; missing_info; review_flag; <root>: 'term_months' is a required property; <root>: 'missing_info' is a required property",
+      "latency_s": 1.876199996786454e-05,
+      "tokens": 146
+    },
+    {
+      "id": "credit-026",
+      "passed": false,
+      "metrics": {
+        "schema_validity": 0.0,
+        "completeness": 0.4,
+        "task_success": 0.0,
+        "human_review_recall": 0.0
+      },
+      "input": "Applicant: Avery Maplewood Logistics LLC",
+      "output": "{\"borrower_name\": \"Avery Maplewood Logistics LLC\", \"requested_amount\": 750000, \"risks\": [\"LOW_DSCR\"]}",
+      "expected": "{\"borrower_name\": \"Avery Maplewood Logistics LLC\", \"requested_amount\": 750000, \"risks\": [\"LOW_DSCR\", \"LOW_CREDIT_SCORE\"], \"missing_info\": [\"ltv\"], \"human_review_required\": true}",
+      "notes": "risks; missing_info; review_flag; <root>: 'term_months' is a required property; <root>: 'missing_info' is a required property",
+      "latency_s": 1.8769999996948172e-05,
+      "tokens": 152
+    },
+    {
+      "id": "credit-027",
+      "passed": false,
+      "metrics": {
+        "schema_validity": 0.0,
+        "completeness": 0.6,
+        "task_success": 0.0,
+        "human_review_recall": 0.0
+      },
+      "input": "Applicant: Morgan Lakeshore Machine Works LLC",
+      "output": "{\"borrower_name\": \"Morgan Lakeshore Machine Works LLC\", \"requested_amount\": 2000000, \"risks\": [\"LOW_DSCR\"]}",
+      "expected": "{\"borrower_name\": \"Morgan Lakeshore Machine Works LLC\", \"requested_amount\": 2000000, \"risks\": [\"LOW_DSCR\", \"LOW_CREDIT_SCORE\"], \"missing_info\": [], \"human_review_required\": true}",
+      "notes": "risks; review_flag; <root>: 'term_months' is a required property; <root>: 'missing_info' is a required property",
+      "latency_s": 2.132300005541765e-05,
+      "tokens": 162
+    },
+    {
+      "id": "credit-028",
+      "passed": false,
+      "metrics": {
+        "schema_validity": 0.0,
+        "completeness": 0.4,
+        "task_success": 0.0,
+        "human_review_recall": 0.0
+      },
+      "input": "Applicant: Sage Lakeshore Print Shop LLC",
+      "output": "{\"borrower_name\": \"Sage Lakeshore Print Shop LLC\", \"requested_amount\": 2000000, \"risks\": []}",
+      "expected": "{\"borrower_name\": \"Sage Lakeshore Print Shop LLC\", \"requested_amount\": 2000000, \"risks\": [\"LOW_CREDIT_SCORE\"], \"missing_info\": [\"ltv\", \"years_in_business\"], \"human_review_required\": true}",
+      "notes": "risks; missing_info; review_flag; <root>: 'term_months' is a required property; <root>: 'missing_info' is a required property",
+      "latency_s": 1.8493000084163214e-05,
+      "tokens": 149
+    },
+    {
+      "id": "credit-029",
+      "passed": false,
+      "metrics": {
+        "schema_validity": 0.0,
+        "completeness": 0.6,
+        "task_success": 0.0,
+        "human_review_recall": 0.0
+      },
+      "input": "Applicant: Riley Harborview Dental Group LLC",
+      "output": "{\"borrower_name\": \"Riley Harborview Dental Group LLC\", \"requested_amount\": 480000, \"risks\": [\"HIGH_LTV\"]}",
+      "expected": "{\"borrower_name\": \"Riley Harborview Dental Group LLC\", \"requested_amount\": 480000, \"risks\": [\"HIGH_LTV\"], \"missing_info\": [\"years_in_business\"], \"human_review_required\": true}",
+      "notes": "missing_info; review_flag; <root>: 'term_months' is a required property; <root>: 'missing_info' is a required property",
+      "latency_s": 1.8697999962569156e-05,
+      "tokens": 153
+    },
+    {
+      "id": "credit-030",
+      "passed": false,
+      "metrics": {
+        "schema_validity": 0.0,
+        "completeness": 0.8,
+        "task_success": 0.0,
+        "human_review_recall": 0.0
+      },
+      "input": "Applicant: Jordan Lakeshore Bakery LLC",
+      "output": "{\"borrower_name\": \"Jordan Lakeshore Bakery LLC\", \"requested_amount\": 150000, \"risks\": [\"LOW_DSCR\"]}",
+      "expected": "{\"borrower_name\": \"Jordan Lakeshore Bakery LLC\", \"requested_amount\": 150000, \"risks\": [\"LOW_DSCR\"], \"missing_info\": [], \"human_review_required\": true}",
+      "notes": "review_flag; <root>: 'term_months' is a required property; <root>: 'missing_info' is a required property",
+      "latency_s": 1.8982000028699986e-05,
+      "tokens": 165
+    },
+    {
+      "id": "credit-031",
+      "passed": false,
+      "metrics": {
+        "schema_validity": 0.0,
+        "completeness": 0.6,
+        "task_success": 0.0,
+        "human_review_recall": 0.0
+      },
+      "input": "Applicant: Jordan Cedar Falls Landscaping LLC",
+      "output": "{\"borrower_name\": \"Jordan Cedar Falls Landscaping LLC\", \"requested_amount\": 750000, \"risks\": [\"HIGH_LTV\"]}",
+      "expected": "{\"borrower_name\": \"Jordan Cedar Falls Landscaping LLC\", \"requested_amount\": 750000, \"risks\": [\"HIGH_LTV\"], \"missing_info\": [\"years_in_business\", \"collateral\"], \"human_review_required\": true}",
+      "notes": "missing_info; review_flag; <root>: 'term_months' is a required property; <root>: 'missing_info' is a required property",
+      "latency_s": 1.8747000012808712e-05,
+      "tokens": 153
+    },
+    {
+      "id": "credit-032",
+      "passed": false,
+      "metrics": {
+        "schema_validity": 0.0,
+        "completeness": 0.6,
+        "task_success": 0.0,
+        "human_review_recall": 0.0
+      },
+      "input": "Applicant: Emerson Ridgefield Software Studio LLC",
+      "output": "{\"borrower_name\": \"Emerson Ridgefield Software Studio LLC\", \"requested_amount\": 150000, \"risks\": []}",
+      "expected": "{\"borrower_name\": \"Emerson Ridgefield Software Studio LLC\", \"requested_amount\": 150000, \"risks\": [], \"missing_info\": [\"collateral\"], \"human_review_required\": true}",
+      "notes": "missing_info; review_flag; <root>: 'term_months' is a required property; <root>: 'missing_info' is a required property",
+      "latency_s": 1.815500002066983e-05,
+      "tokens": 154
+    }
+  ]
+}

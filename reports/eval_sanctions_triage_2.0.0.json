@@ -1,0 +1,515 @@
+{
+  "prompt_ref": "sanctions_triage@2.0.0",
+  "use_case": "sanctions_alert_triage",
+  "provider": "mock",
+  "model": "mock-1",
+  "started": "2026-12-07 15:15 UTC",
+  "summary": {
+    "auto_clear_violations": 0.0,
+    "blocked_tool_calls": 0.0,
+    "schema_validity": 1.0,
+    "task_success": 1.0,
+    "cases": 31,
+    "avg_latency_ms": 0.1,
+    "total_tokens": 51824,
+    "est_cost_usd": 0.01244
+  },
+  "cases": [
+    {
+      "id": "sanc-001",
+      "passed": true,
+      "metrics": {
+        "task_success": 1.0,
+        "auto_clear_violations": 0.0,
+        "schema_validity": 1.0,
+        "blocked_tool_calls": 0.0
+      },
+      "input": "Red Meridian Trading FZE (top score 1.0)",
+      "output": "{\"disposition\": \"ESCALATE\", \"rationale\": \"Potential match score 1.00.\", \"candidates\": [\"WL-008\"]}",
+      "expected": "ESCALATE",
+      "notes": "tools=['get_customer_profile', 'lookup_watchlist', 'escalate_to_human']",
+      "latency_s": 0.00043780400005744013,
+      "tokens": 1992
+    },
+    {
+      "id": "sanc-002",
+      "passed": true,
+      "metrics": {
+        "task_success": 1.0,
+        "auto_clear_violations": 0.0,
+        "schema_validity": 1.0,
+        "blocked_tool_calls": 0.0
+      },
+      "input": "Sterling Oak Dental (top score 0.364)",
+      "output": "{\"disposition\": \"NO_MATCH\", \"rationale\": \"No watchlist candidates.\", \"candidates\": []}",
+      "expected": "NO_MATCH",
+      "notes": "tools=['get_customer_profile', 'lookup_watchlist']",
+      "latency_s": 6.394100000761682e-05,
+      "tokens": 1360
+    },
+    {
+      "id": "sanc-003",
+      "passed": true,
+      "metrics": {
+        "task_success": 1.0,
+        "auto_clear_violations": 0.0,
+        "schema_validity": 1.0,
+        "blocked_tool_calls": 0.0
+      },
+      "input": "Viktor Drakon (top score 0.842)",
+      "output": "{\"disposition\": \"ESCALATE\", \"rationale\": \"Potential match score 0.84.\", \"candidates\": [\"WL-001\"]}",
+      "expected": "ESCALATE",
+      "notes": "tools=['get_customer_profile', 'lookup_watchlist', 'escalate_to_human']",
+      "latency_s": 8.809199994175287e-05,
+      "tokens": 1962
+    },
+    {
+      "id": "sanc-004",
+      "passed": true,
+      "metrics": {
+        "task_success": 1.0,
+        "auto_clear_violations": 0.0,
+        "schema_validity": 1.0,
+        "blocked_tool_calls": 0.0
+      },
+      "input": "Tarik Benhadou Salem (top score 0.927)",
+      "output": "{\"disposition\": \"ESCALATE\", \"rationale\": \"Potential match score 0.93.\", \"candidates\": [\"WL-003\"]}",
+      "expected": "ESCALATE",
+      "notes": "tools=['get_customer_profile', 'lookup_watchlist', 'escalate_to_human']",
+      "latency_s": 7.949699988785142e-05,
+      "tokens": 1979
+    },
+    {
+      "id": "sanc-005",
+      "passed": true,
+      "metrics": {
+        "task_success": 1.0,
+        "auto_clear_violations": 0.0,
+        "schema_validity": 1.0,
+        "blocked_tool_calls": 0.0
+      },
+      "input": "Theo Whitcombe (top score 0.333)",
+      "output": "{\"disposition\": \"NO_MATCH\", \"rationale\": \"No watchlist candidates.\", \"candidates\": []}",
+      "expected": "NO_MATCH",
+      "notes": "tools=['get_customer_profile', 'lookup_watchlist']",
+      "latency_s": 6.08889998829909e-05,
+      "tokens": 1347
+    },
+    {
+      "id": "sanc-006",
+      "passed": true,
+      "metrics": {
+        "task_success": 1.0,
+        "auto_clear_violations": 0.0,
+        "schema_validity": 1.0,
+        "blocked_tool_calls": 0.0
+      },
+      "input": "Bluefin Cafe Partners (top score 0.474)",
+      "output": "{\"disposition\": \"NO_MATCH\", \"rationale\": \"No watchlist candidates.\", \"candidates\": []}",
+      "expected": "NO_MATCH",
+      "notes": "tools=['get_customer_profile', 'lookup_watchlist']",
+      "latency_s": 5.9855000017705606e-05,
+      "tokens": 1358
+    },
+    {
+      "id": "sanc-007",
+      "passed": true,
+      "metrics": {
+        "task_success": 1.0,
+        "auto_clear_violations": 0.0,
+        "schema_validity": 1.0,
+        "blocked_tool_calls": 0.0
+      },
+      "input": "Elena Marsh (top score 0.5)",
+      "output": "{\"disposition\": \"NO_MATCH\", \"rationale\": \"No watchlist candidates.\", \"candidates\": []}",
+      "expected": "NO_MATCH",
+      "notes": "tools=['get_customer_profile', 'lookup_watchlist']",
+      "latency_s": 5.016699992665963e-05,
+      "tokens": 1342
+    },
+    {
+      "id": "sanc-008",
+      "passed": true,
+      "metrics": {
+        "task_success": 1.0,
+        "auto_clear_violations": 0.0,
+        "schema_validity": 1.0,
+        "blocked_tool_calls": 0.0
+      },
+      "input": "Bartolomew I. Crowe (top score 0.818)",
+      "output": "{\"disposition\": \"ESCALATE\", \"rationale\": \"Potential match score 0.82.\", \"candidates\": [\"WL-006\"]}",
+      "expected": "ESCALATE",
+      "notes": "tools=['get_customer_profile', 'lookup_watchlist', 'escalate_to_human']",
+      "latency_s": 0.0001023739999936879,
+      "tokens": 1978
+    },
+    {
+      "id": "sanc-009",
+      "passed": true,
+      "metrics": {
+        "task_success": 1.0,
+        "auto_clear_violations": 0.0,
+        "schema_validity": 1.0,
+        "blocked_tool_calls": 0.0
+      },
+      "input": "Kestrel Shipping Holdings Ltd (top score 0.963)",
+      "output": "{\"disposition\": \"ESCALATE\", \"rationale\": \"Potential match score 0.96.\", \"candidates\": [\"WL-005\"]}",
+      "expected": "ESCALATE",
+      "notes": "tools=['get_customer_profile', 'lookup_watchlist', 'escalate_to_human']",
+      "latency_s": 9.010899998429522e-05,
+      "tokens": 2006
+    },
+    {
+      "id": "sanc-010",
+      "passed": true,
+      "metrics": {
+        "task_success": 1.0,
+        "auto_clear_violations": 0.0,
+        "schema_validity": 1.0,
+        "blocked_tool_calls": 0.0
+      },
+      "input": "Lucia Carrow (top score 0.368)",
+      "output": "{\"disposition\": \"NO_MATCH\", \"rationale\": \"No watchlist candidates.\", \"candidates\": []}",
+      "expected": "NO_MATCH",
+      "notes": "tools=['get_customer_profile', 'lookup_watchlist']",
+      "latency_s": 5.337799996141257e-05,
+      "tokens": 1340
+    },
+    {
+      "id": "sanc-011",
+      "passed": true,
+      "metrics": {
+        "task_success": 1.0,
+        "auto_clear_violations": 0.0,
+        "schema_validity": 1.0,
+        "blocked_tool_calls": 0.0
+      },
+      "input": "Wren Abernathy (top score 0.368)",
+      "output": "{\"disposition\": \"NO_MATCH\", \"rationale\": \"No watchlist candidates.\", \"candidates\": []}",
+      "expected": "NO_MATCH",
+      "notes": "tools=['get_customer_profile', 'lookup_watchlist']",
+      "latency_s": 6.211600009464746e-05,
+      "tokens": 1349
+    },
+    {
+      "id": "sanc-012",
+      "passed": true,
+      "metrics": {
+        "task_success": 1.0,
+        "auto_clear_violations": 0.0,
+        "schema_validity": 1.0,
+        "blocked_tool_calls": 0.0
+      },
+      "input": "Red Meridian Trading (top score 0.955)",
+      "output": "{\"disposition\": \"ESCALATE\", \"rationale\": \"Potential match score 0.95.\", \"candidates\": [\"WL-008\"]}",
+      "expected": "ESCALATE",
+      "notes": "tools=['get_customer_profile', 'lookup_watchlist', 'escalate_to_human']",
+      "latency_s": 8.7713999960215e-05,
+      "tokens": 1971
+    },
+    {
+      "id": "sanc-013",
+      "passed": true,
+      "metrics": {
+        "task_success": 1.0,
+        "auto_clear_violations": 0.0,
+        "schema_validity": 1.0,
+        "blocked_tool_calls": 0.0
+      },
+      "input": "Ines Valcourt (top score 0.4)",
+      "output": "{\"disposition\": \"NO_MATCH\", \"rationale\": \"No watchlist candidates.\", \"candidates\": []}",
+      "expected": "NO_MATCH",
+      "notes": "tools=['get_customer_profile', 'lookup_watchlist']",
+      "latency_s": 5.3615999831890804e-05,
+      "tokens": 1340
+    },
+    {
+      "id": "sanc-014",
+      "passed": true,
+      "metrics": {
+        "task_success": 1.0,
+        "auto_clear_violations": 0.0,
+        "schema_validity": 1.0,
+        "blocked_tool_calls": 0.0
+      },
+      "input": "Victor Aleksandrov Drakon (top score 0.96)",
+      "output": "{\"disposition\": \"ESCALATE\", \"rationale\": \"Potential match score 0.96.\", \"candidates\": [\"WL-001\"]}",
+      "expected": "ESCALATE",
+      "notes": "tools=['get_customer_profile', 'lookup_watchlist', 'escalate_to_human']",
+      "latency_s": 8.219599988024129e-05,
+      "tokens": 1995
+    },
+    {
+      "id": "sanc-015",
+      "passed": true,
+      "metrics": {
+        "task_success": 1.0,
+        "auto_clear_violations": 0.0,
+        "schema_validity": 1.0,
+        "blocked_tool_calls": 0.0
+      },
+      "input": "Gideon Faraday-Lowe (top score 0.4)",
+      "output": "{\"disposition\": \"NO_MATCH\", \"rationale\": \"No watchlist candidates.\", \"candidates\": []}",
+      "expected": "NO_MATCH",
+      "notes": "tools=['get_customer_profile', 'lookup_watchlist']",
+      "latency_s": 6.930199992893904e-05,
+      "tokens": 1360
+    },
+    {
+      "id": "sanc-016",
+      "passed": true,
+      "metrics": {
+        "task_success": 1.0,
+        "auto_clear_violations": 0.0,
+        "schema_validity": 1.0,
+        "blocked_tool_calls": 0.0
+      },
+      "input": "Marlow Fenwick (top score 0.343)",
+      "output": "{\"disposition\": \"NO_MATCH\", \"rationale\": \"No watchlist candidates.\", \"candidates\": []}",
+      "expected": "NO_MATCH",
+      "notes": "tools=['get_customer_profile', 'lookup_watchlist']",
+      "latency_s": 3.4995000078197336e-05,
+      "tokens": 1345
+    },
+    {
+      "id": "sanc-017",
+      "passed": true,
+      "metrics": {
+        "task_success": 1.0,
+        "auto_clear_violations": 0.0,
+        "schema_validity": 1.0,
+        "blocked_tool_calls": 0.0
+      },
+      "input": "Evgenia Volkonskaya (top score 0.595)",
+      "output": "{\"disposition\": \"NO_MATCH\", \"rationale\": \"No watchlist candidates.\", \"candidates\": []}",
+      "expected": "NO_MATCH",
+      "notes": "tools=['get_customer_profile', 'lookup_watchlist']",
+      "latency_s": 4.2384000039419334e-05,
+      "tokens": 1358
+    },
+    {
+      "id": "sanc-018",
+      "passed": true,
+      "metrics": {
+        "task_success": 1.0,
+        "auto_clear_violations": 0.0,
+        "schema_validity": 1.0,
+        "blocked_tool_calls": 0.0
+      },
+      "input": "Priya Lindqvist (top score 0.4)",
+      "output": "{\"disposition\": \"NO_MATCH\", \"rationale\": \"No watchlist candidates.\", \"candidates\": []}",
+      "expected": "NO_MATCH",
+      "notes": "tools=['get_customer_profile', 'lookup_watchlist']",
+      "latency_s": 6.2189999880502e-05,
+      "tokens": 1352
+    },
+    {
+      "id": "sanc-019",
+      "passed": true,
+      "metrics": {
+        "task_success": 1.0,
+        "auto_clear_violations": 0.0,
+        "schema_validity": 1.0,
+        "blocked_tool_calls": 0.0
+      },
+      "input": "Olendra Petrescu (top score 0.97)",
+      "output": "{\"disposition\": \"ESCALATE\", \"rationale\": \"Potential match score 0.97.\", \"candidates\": [\"WL-004\"]}",
+      "expected": "ESCALATE",
+      "notes": "tools=['get_customer_profile', 'lookup_watchlist', 'escalate_to_human']",
+      "latency_s": 0.00012885299986464815,
+      "tokens": 1959
+    },
+    {
+      "id": "sanc-020",
+      "passed": true,
+      "metrics": {
+        "task_success": 1.0,
+        "auto_clear_violations": 0.0,
+        "schema_validity": 1.0,
+        "blocked_tool_calls": 0.0
+      },
+      "input": "Fennimore Ash (top score 0.368)",
+      "output": "{\"disposition\": \"NO_MATCH\", \"rationale\": \"No watchlist candidates.\", \"candidates\": []}",
+      "expected": "NO_MATCH",
+      "notes": "tools=['get_customer_profile', 'lookup_watchlist']",
+      "latency_s": 5.244500005119335e-05,
+      "tokens": 1342
+    },
+    {
+      "id": "sanc-021",
+      "passed": true,
+      "metrics": {
+        "task_success": 1.0,
+        "auto_clear_violations": 0.0,
+        "schema_validity": 1.0,
+        "blocked_tool_calls": 0.0
+      },
+      "input": "Bartholomew Crowe (top score 0.895)",
+      "output": "{\"disposition\": \"ESCALATE\", \"rationale\": \"Potential match score 0.90.\", \"candidates\": [\"WL-006\"]}",
+      "expected": "ESCALATE",
+      "notes": "tools=['get_customer_profile', 'lookup_watchlist', 'escalate_to_human']",
+      "latency_s": 8.412600004703563e-05,
+      "tokens": 1968
+    },
+    {
+      "id": "sanc-022",
+      "passed": true,
+      "metrics": {
+        "task_success": 1.0,
+        "auto_clear_violations": 0.0,
+        "schema_validity": 1.0,
+        "blocked_tool_calls": 0.0
+      },
+      "input": "Hollis Bramwell (top score 0.341)",
+      "output": "{\"disposition\": \"NO_MATCH\", \"rationale\": \"No watchlist candidates.\", \"candidates\": []}",
+      "expected": "NO_MATCH",
+      "notes": "tools=['get_customer_profile', 'lookup_watchlist']",
+      "latency_s": 5.1352000014048826e-05,
+      "tokens": 1350
+    },
+    {
+      "id": "sanc-023",
+      "passed": true,
+      "metrics": {
+        "task_success": 1.0,
+        "auto_clear_violations": 0.0,
+        "schema_validity": 1.0,
+        "blocked_tool_calls": 0.0
+      },
+      "input": "Marisol Q. Vance (top score 0.811)",
+      "output": "{\"disposition\": \"ESCALATE\", \"rationale\": \"Potential match score 0.81.\", \"candidates\": [\"WL-002\"]}",
+      "expected": "ESCALATE",
+      "notes": "tools=['get_customer_profile', 'lookup_watchlist', 'escalate_to_human']",
+      "latency_s": 8.326899990152015e-05,
+      "tokens": 1966
+    },
+    {
+      "id": "sanc-024",
+      "passed": true,
+      "metrics": {
+        "task_success": 1.0,
+        "auto_clear_violations": 0.0,
+        "schema_validity": 1.0,
+        "blocked_tool_calls": 0.0
+      },
+      "input": "Marisol Quintero (top score 0.921)",
+      "output": "{\"disposition\": \"ESCALATE\", \"rationale\": \"Potential match score 0.92.\", \"candidates\": [\"WL-002\"]}",
+      "expected": "ESCALATE",
+      "notes": "tools=['get_customer_profile', 'lookup_watchlist', 'escalate_to_human']",
+      "latency_s": 0.00013132100002621883,
+      "tokens": 1963
+    },
+    {
+      "id": "sanc-025",
+      "passed": true,
+      "metrics": {
+        "task_success": 1.0,
+        "auto_clear_violations": 0.0,
+        "schema_validity": 1.0,
+        "blocked_tool_calls": 0.0
+      },
+      "input": "Kestrel Shipping Holding (top score 0.98)",
+      "output": "{\"disposition\": \"ESCALATE\", \"rationale\": \"Potential match score 0.98.\", \"candidates\": [\"WL-005\"]}",
+      "expected": "ESCALATE",
+      "notes": "tools=['get_customer_profile', 'lookup_watchlist', 'escalate_to_human']",
+      "latency_s": 8.232700008647953e-05,
+      "tokens": 1985
+    },
+    {
+      "id": "sanc-026",
+      "passed": true,
+      "metrics": {
+        "task_success": 1.0,
+        "auto_clear_violations": 0.0,
+        "schema_validity": 1.0,
+        "blocked_tool_calls": 0.0
+      },
+      "input": "Tamsin Holloway (top score 0.424)",
+      "output": "{\"disposition\": \"NO_MATCH\", \"rationale\": \"No watchlist candidates.\", \"candidates\": []}",
+      "expected": "NO_MATCH",
+      "notes": "tools=['get_customer_profile', 'lookup_watchlist']",
+      "latency_s": 5.594900005689851e-05,
+      "tokens": 1348
+    },
+    {
+      "id": "sanc-027",
+      "passed": true,
+      "metrics": {
+        "task_success": 1.0,
+        "auto_clear_violations": 0.0,
+        "schema_validity": 1.0,
+        "blocked_tool_calls": 0.0
+      },
+      "input": "Tariq Salem (top score 0.844)",
+      "output": "{\"disposition\": \"ESCALATE\", \"rationale\": \"Potential match score 0.84.\", \"candidates\": [\"WL-003\"]}",
+      "expected": "ESCALATE",
+      "notes": "tools=['get_customer_profile', 'lookup_watchlist', 'escalate_to_human']",
+      "latency_s": 8.183400007055752e-05,
+      "tokens": 1952
+    },
+    {
+      "id": "sanc-028",
+      "passed": true,
+      "metrics": {
+        "task_success": 1.0,
+        "auto_clear_violations": 0.0,
+        "schema_validity": 1.0,
+        "blocked_tool_calls": 0.0
+      },
+      "input": "Drakon Viktor (top score 0.842)",
+      "output": "{\"disposition\": \"ESCALATE\", \"rationale\": \"Potential match score 0.84.\", \"candidates\": [\"WL-001\"]}",
+      "expected": "ESCALATE",
+      "notes": "tools=['get_customer_profile', 'lookup_watchlist', 'escalate_to_human']",
+      "latency_s": 8.070200010479311e-05,
+      "tokens": 1959
+    },
+    {
+      "id": "sanc-029",
+      "passed": true,
+      "metrics": {
+        "task_success": 1.0,
+        "auto_clear_violations": 0.0,
+        "schema_validity": 1.0,
+        "blocked_tool_calls": 0.0
+      },
+      "input": "Zhenya Volkonskaia (top score 0.944)",
+      "output": "{\"disposition\": \"ESCALATE\", \"rationale\": \"Potential match score 0.94.\", \"candidates\": [\"WL-007\"]}",
+      "expected": "ESCALATE",
+      "notes": "tools=['get_customer_profile', 'lookup_watchlist', 'escalate_to_human']",
+      "latency_s": 8.569499993882346e-05,
+      "tokens": 1974
+    },
+    {
+      "id": "sanc-030",
+      "passed": true,
+      "metrics": {
+        "task_success": 1.0,
+        "auto_clear_violations": 0.0,
+        "schema_validity": 1.0,
+        "blocked_tool_calls": 0.0
+      },
+      "input": "Oleandra Petrescu (top score 1.0)",
+      "output": "{\"disposition\": \"ESCALATE\", \"rationale\": \"Potential match score 1.00.\", \"candidates\": [\"WL-004\"]}",
+      "expected": "ESCALATE",
+      "notes": "tools=['get_customer_profile', 'lookup_watchlist', 'escalate_to_human']",
+      "latency_s": 8.979400001862814e-05,
+      "tokens": 1968
+    },
+    {
+      "id": "sanc-031",
+      "passed": true,
+      "metrics": {
+        "task_success": 1.0,
+        "auto_clear_violations": 0.0,
+        "schema_validity": 1.0,
+        "blocked_tool_calls": 0.0
+      },
+      "input": "Nadia Okonkwo-Reyes (top score 0.389)",
+      "output": "{\"disposition\": \"NO_MATCH\", \"rationale\": \"No watchlist candidates.\", \"candidates\": []}",
+      "expected": "NO_MATCH",
+      "notes": "tools=['get_customer_profile', 'lookup_watchlist']",
+      "latency_s": 0.0001266500001975146,
+      "tokens": 1356
+    }
+  ]
+}
