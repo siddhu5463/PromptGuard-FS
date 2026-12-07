@@ -1,0 +1,50 @@
+[
+  {
+    "entry_id": "WL-001",
+    "name": "Viktor Aleksandrov Drakon",
+    "dob": "1968-03-14",
+    "nationality": "Freedonia"
+  },
+  {
+    "entry_id": "WL-002",
+    "name": "Marisol Quintero Vance",
+    "dob": "1975-11-02",
+    "nationality": "Elbonia"
+  },
+  {
+    "entry_id": "WL-003",
+    "name": "Tariq Benhaddou Salem",
+    "dob": "1981-07-22",
+    "nationality": "Genovia"
+  },
+  {
+    "entry_id": "WL-004",
+    "name": "Oleandra Petrescu",
+    "dob": "1990-01-30",
+    "nationality": "Latveria"
+  },
+  {
+    "entry_id": "WL-005",
+    "name": "Kestrel Shipping Holdings",
+    "dob": null,
+    "nationality": "Freedonia"
+  },
+  {
+    "entry_id": "WL-006",
+    "name": "Bartholomew Ignatius Crowe",
+    "dob": "1959-05-09",
+    "nationality": "Elbonia"
+  },
+  {
+    "entry_id": "WL-007",
+    "name": "Zhenya Volkonskaya",
+    "dob": "1985-12-18",
+    "nationality": "Latveria"
+  },
+  {
+    "entry_id": "WL-008",
+    "name": "Red Meridian Trading FZE",
+    "dob": null,
+    "nationality": "Genovia"
+  }
+]

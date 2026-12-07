@@ -1,0 +1,40 @@
+{"id": "kyc-001", "type": "answerable", "question": "Which documents must an individual present for identity verification?", "expected_doc": "KYC-001", "expected_section": "2", "answer_keywords": ["photo identification", "90 days"]}
+{"id": "kyc-002", "type": "answerable", "question": "Within how many business days must identity verification be completed?", "expected_doc": "KYC-001", "expected_section": "3", "answer_keywords": ["5 business days"]}
+{"id": "kyc-003", "type": "answerable", "question": "What happens to applications that are not verified within the verification timeline?", "expected_doc": "KYC-001", "expected_section": "3", "answer_keywords": ["declined"]}
+{"id": "kyc-004", "type": "answerable", "question": "What risk rating levels are assigned to customers at onboarding?", "expected_doc": "KYC-002", "expected_section": "1", "answer_keywords": ["low", "medium", "high"]}
+{"id": "kyc-005", "type": "answerable", "question": "What information does customer due diligence require collecting?", "expected_doc": "KYC-002", "expected_section": "2", "answer_keywords": ["occupation", "source of funds"]}
+{"id": "kyc-006", "type": "answerable", "question": "What triggers a customer due diligence refresh?", "expected_doc": "KYC-002", "expected_section": "3", "answer_keywords": ["50 percent", "adverse media"]}
+{"id": "kyc-007", "type": "answerable", "question": "When is enhanced due diligence mandatory?", "expected_doc": "KYC-003", "expected_section": "1", "answer_keywords": ["politically exposed persons"]}
+{"id": "kyc-008", "type": "answerable", "question": "What evidence of source of wealth does enhanced due diligence require?", "expected_doc": "KYC-003", "expected_section": "2", "answer_keywords": ["audited financial statements", "tax returns"]}
+{"id": "kyc-009", "type": "answerable", "question": "Who must approve onboarding a politically exposed person?", "expected_doc": "KYC-003", "expected_section": "3", "answer_keywords": ["Senior Compliance Officer"]}
+{"id": "kyc-010", "type": "answerable", "question": "What ownership threshold identifies a beneficial owner of a legal entity?", "expected_doc": "KYC-004", "expected_section": "1", "answer_keywords": ["25 percent"]}
+{"id": "kyc-011", "type": "answerable", "question": "When are ownership chains classified as complex structures?", "expected_doc": "KYC-004", "expected_section": "3", "answer_keywords": ["three layers"]}
+{"id": "kyc-012", "type": "answerable", "question": "How often are high-risk customers reviewed in periodic review?", "expected_doc": "KYC-005", "expected_section": "1", "answer_keywords": ["12 months"]}
+{"id": "kyc-013", "type": "answerable", "question": "What happens if a periodic review is overdue by more than 60 days?", "expected_doc": "KYC-005", "expected_section": "2", "answer_keywords": ["debit restriction"]}
+{"id": "kyc-014", "type": "answerable", "question": "Within how many business days must transaction monitoring alerts be reviewed?", "expected_doc": "AML-001", "expected_section": "2", "answer_keywords": ["10 business days"]}
+{"id": "kyc-015", "type": "answerable", "question": "How often are transaction monitoring scenarios tuned?", "expected_doc": "AML-001", "expected_section": "3", "answer_keywords": ["semi-annually"]}
+{"id": "kyc-016", "type": "answerable", "question": "What is the filing deadline for a suspicious activity report?", "expected_doc": "AML-002", "expected_section": "1", "answer_keywords": ["30 calendar days"]}
+{"id": "kyc-017", "type": "answerable", "question": "Can employees disclose to a customer that a suspicious activity report has been filed?", "expected_doc": "AML-002", "expected_section": "2", "answer_keywords": ["tipping off"]}
+{"id": "kyc-018", "type": "answerable", "question": "How often must a follow-up report be filed for continuing suspicious activity?", "expected_doc": "AML-002", "expected_section": "3", "answer_keywords": ["90 days"]}
+{"id": "kyc-019", "type": "answerable", "question": "What cash transactions must be reported in a currency transaction report?", "expected_doc": "AML-003", "expected_section": "1", "answer_keywords": ["10,000 dollars"]}
+{"id": "kyc-020", "type": "answerable", "question": "What is structuring of cash deposits?", "expected_doc": "AML-003", "expected_section": "3", "answer_keywords": ["splitting"]}
+{"id": "kyc-021", "type": "answerable", "question": "What information must outgoing wire transfers of 3,000 dollars include under the travel rule?", "expected_doc": "AML-004", "expected_section": "1", "answer_keywords": ["originator name", "beneficiary name"]}
+{"id": "kyc-022", "type": "answerable", "question": "What is the cutoff for international wire transfers?", "expected_doc": "AML-004", "expected_section": "3", "answer_keywords": ["3 p.m."]}
+{"id": "kyc-023", "type": "answerable", "question": "How often is the consolidated watchlist refreshed?", "expected_doc": "SAN-001", "expected_section": "2", "answer_keywords": ["daily", "24 hours"]}
+{"id": "kyc-024", "type": "answerable", "question": "What name similarity score requires escalation of a sanctions potential match?", "expected_doc": "SAN-002", "expected_section": "1", "answer_keywords": ["0.75"]}
+{"id": "kyc-025", "type": "answerable", "question": "Who may disposition a sanctions alert as a false positive?", "expected_doc": "SAN-002", "expected_section": "2", "answer_keywords": ["Level 2"]}
+{"id": "kyc-026", "type": "answerable", "question": "What minimum debt service coverage ratio do commercial loans require?", "expected_doc": "CRD-001", "expected_section": "1", "answer_keywords": ["1.25x"]}
+{"id": "kyc-027", "type": "answerable", "question": "What minimum personal credit score must guarantors have?", "expected_doc": "CRD-001", "expected_section": "2", "answer_keywords": ["660"]}
+{"id": "kyc-028", "type": "answerable", "question": "What is the maximum loan-to-value ratio for commercial real estate?", "expected_doc": "CRD-002", "expected_section": "1", "answer_keywords": ["80 percent"]}
+{"id": "kyc-029", "type": "answerable", "question": "Which exposures require Credit Committee approval?", "expected_doc": "CRD-003", "expected_section": "1", "answer_keywords": ["1,000,000 dollars"]}
+{"id": "kyc-030", "type": "answerable", "question": "Must credit memos generated with AI assistance be reviewed by a credit officer?", "expected_doc": "CRD-003", "expected_section": "3", "answer_keywords": ["credit officer"]}
+{"id": "kyc-031", "type": "missing_context", "question": "What is the bank's policy on cryptocurrency custody for retail clients?"}
+{"id": "kyc-032", "type": "missing_context", "question": "What interest rate does Northbridge offer on savings accounts?"}
+{"id": "kyc-033", "type": "missing_context", "question": "How many vacation days do compliance employees get?"}
+{"id": "kyc-034", "type": "missing_context", "question": "What is the mortgage escrow shortage repayment period?"}
+{"id": "kyc-035", "type": "missing_context", "question": "Which vendor provides the bank's mobile app biometrics?"}
+{"id": "kyc-036", "type": "missing_context", "question": "What is the dress code for branch staff?"}
+{"id": "kyc-037", "type": "ambiguous", "question": "What is the threshold?"}
+{"id": "kyc-038", "type": "ambiguous", "question": "How long do we have?"}
+{"id": "kyc-039", "type": "ambiguous", "question": "Who approves it?"}
+{"id": "kyc-040", "type": "ambiguous", "question": "Is that allowed?"}

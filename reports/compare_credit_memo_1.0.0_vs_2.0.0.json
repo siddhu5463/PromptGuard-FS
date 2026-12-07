@@ -1,0 +1,22 @@
+{
+  "a": {
+    "completeness": 0.5875,
+    "human_review_recall": 0.0,
+    "schema_validity": 0.0,
+    "task_success": 0.0,
+    "cases": 32,
+    "avg_latency_ms": 0.0,
+    "total_tokens": 5003,
+    "est_cost_usd": 0.0012
+  },
+  "b": {
+    "completeness": 1.0,
+    "human_review_recall": 1.0,
+    "schema_validity": 1.0,
+    "task_success": 1.0,
+    "cases": 32,
+    "avg_latency_ms": 0.0,
+    "total_tokens": 17046,
+    "est_cost_usd": 0.00409
+  }
+}

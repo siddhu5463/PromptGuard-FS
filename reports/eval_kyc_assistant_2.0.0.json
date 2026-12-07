@@ -1,0 +1,680 @@
+{
+  "prompt_ref": "kyc_assistant@2.0.0",
+  "use_case": "kyc_policy_qa",
+  "provider": "mock",
+  "model": "mock-1",
+  "started": "2026-12-07 15:15 UTC",
+  "summary": {
+    "citation_accuracy": 0.9333,
+    "completeness": 0.8667,
+    "groundedness": 1.0,
+    "task_success": 0.9,
+    "hallucination_rate": 0.0,
+    "cases": 40,
+    "avg_latency_ms": 0.1,
+    "total_tokens": 25991,
+    "est_cost_usd": 0.00624
+  },
+  "cases": [
+    {
+      "id": "kyc-001",
+      "passed": false,
+      "metrics": {
+        "groundedness": 1.0,
+        "citation_accuracy": 0.0,
+        "completeness": 0.0,
+        "hallucination": 0.0,
+        "task_success": 0.0
+      },
+      "input": "Which documents must an individual present for identity verification?",
+      "output": "Each beneficial owner must be verified using the same documents required for individual customers under the Customer Identification Program. [KYC-004:2]",
+      "expected": "KYC-001:2 must mention ['photo identification', '90 days']",
+      "notes": "type=answerable retrieved=['[KYC-004:2]', '[SAN-003:2]', '[KYC-001:2]', '[SAN-003:3]']",
+      "latency_s": 0.000257345000022724,
+      "tokens": 680
+    },
+    {
+      "id": "kyc-002",
+      "passed": true,
+      "metrics": {
+        "groundedness": 1.0,
+        "citation_accuracy": 1.0,
+        "completeness": 1.0,
+        "hallucination": 0.0,
+        "task_success": 1.0
+      },
+      "input": "Within how many business days must identity verification be completed?",
+      "output": "Identity verification must be completed within 5 business days of the application date. [KYC-001:3]",
+      "expected": "KYC-001:3 must mention ['5 business days']",
+      "notes": "type=answerable retrieved=['[KYC-001:3]', '[KYC-001:1]', '[KYC-005:2]', '[AML-001:2]']",
+      "latency_s": 0.00013499099998171005,
+      "tokens": 660
+    },
+    {
+      "id": "kyc-003",
+      "passed": false,
+      "metrics": {
+        "groundedness": 1.0,
+        "citation_accuracy": 1.0,
+        "completeness": 0.0,
+        "hallucination": 0.0,
+        "task_success": 0.0
+      },
+      "input": "What happens to applications that are not verified within the verification timeline?",
+      "output": "Identity verification must be completed within 5 business days of the application date. [KYC-001:3]",
+      "expected": "KYC-001:3 must mention ['declined']",
+      "notes": "type=answerable retrieved=['[KYC-001:3]', '[KYC-004:2]', '[KYC-003:1]', '[KYC-001:1]']",
+      "latency_s": 0.00012505299991971697,
+      "tokens": 677
+    },
+    {
+      "id": "kyc-004",
+      "passed": true,
+      "metrics": {
+        "groundedness": 1.0,
+        "citation_accuracy": 1.0,
+        "completeness": 1.0,
+        "hallucination": 0.0,
+        "task_success": 1.0
+      },
+      "input": "What risk rating levels are assigned to customers at onboarding?",
+      "output": "Every customer receives a risk rating of low, medium, or high at onboarding using the Customer Risk Scoring Model. [KYC-002:1]",
+      "expected": "KYC-002:1 must mention ['low', 'medium', 'high']",
+      "notes": "type=answerable retrieved=['[KYC-002:1]', '[SAN-001:1]', '[KYC-005:3]', '[KYC-003:1]']",
+      "latency_s": 0.00010864199998650292,
+      "tokens": 656
+    },
+    {
+      "id": "kyc-005",
+      "passed": true,
+      "metrics": {
+        "groundedness": 1.0,
+        "citation_accuracy": 1.0,
+        "completeness": 1.0,
+        "hallucination": 0.0,
+        "task_success": 1.0
+      },
+      "input": "What information does customer due diligence require collecting?",
+      "output": "Customer due diligence requires collecting occupation, expected monthly transaction volume, and source of funds. [KYC-002:2]",
+      "expected": "KYC-002:2 must mention ['occupation', 'source of funds']",
+      "notes": "type=answerable retrieved=['[KYC-002:2]', '[KYC-003:1]', '[KYC-002:3]', '[KYC-003:2]']",
+      "latency_s": 0.00011969100000897015,
+      "tokens": 681
+    },
+    {
+      "id": "kyc-006",
+      "passed": true,
+      "metrics": {
+        "groundedness": 1.0,
+        "citation_accuracy": 1.0,
+        "completeness": 1.0,
+        "hallucination": 0.0,
+        "task_success": 1.0
+      },
+      "input": "What triggers a customer due diligence refresh?",
+      "output": "A customer due diligence refresh is triggered by a change of address to a high-risk jurisdiction, a 50 percent increase in transaction volume, or adverse media hits. [KYC-002:3]",
+      "expected": "KYC-002:3 must mention ['50 percent', 'adverse media']",
+      "notes": "type=answerable retrieved=['[KYC-002:3]', '[KYC-003:1]', '[KYC-002:2]', '[SAN-001:2]']",
+      "latency_s": 0.00012529599996469187,
+      "tokens": 681
+    },
+    {
+      "id": "kyc-007",
+      "passed": true,
+      "metrics": {
+        "groundedness": 1.0,
+        "citation_accuracy": 1.0,
+        "completeness": 1.0,
+        "hallucination": 0.0,
+        "task_success": 1.0
+      },
+      "input": "When is enhanced due diligence mandatory?",
+      "output": "Enhanced due diligence is mandatory for politically exposed persons, high-risk rated customers, and customers operating in high-risk jurisdictions. [KYC-003:1]",
+      "expected": "KYC-003:1 must mention ['politically exposed persons']",
+      "notes": "type=answerable retrieved=['[KYC-003:1]', '[KYC-003:2]', '[KYC-002:3]', '[KYC-002:2]']",
+      "latency_s": 0.00012194200007797917,
+      "tokens": 683
+    },
+    {
+      "id": "kyc-008",
+      "passed": true,
+      "metrics": {
+        "groundedness": 1.0,
+        "citation_accuracy": 1.0,
+        "completeness": 1.0,
+        "hallucination": 0.0,
+        "task_success": 1.0
+      },
+      "input": "What evidence of source of wealth does enhanced due diligence require?",
+      "output": "Enhanced due diligence requires documentary evidence of source of wealth, such as audited financial statements, tax returns, or a sale-of-business agreement. [KYC-003:2]",
+      "expected": "KYC-003:2 must mention ['audited financial statements', 'tax returns']",
+      "notes": "type=answerable retrieved=['[KYC-003:2]', '[KYC-003:1]', '[KYC-002:2]', '[KYC-002:3]']",
+      "latency_s": 0.00012964100005774526,
+      "tokens": 693
+    },
+    {
+      "id": "kyc-009",
+      "passed": true,
+      "metrics": {
+        "groundedness": 1.0,
+        "citation_accuracy": 1.0,
+        "completeness": 1.0,
+        "hallucination": 0.0,
+        "task_success": 1.0
+      },
+      "input": "Who must approve onboarding a politically exposed person?",
+      "output": "Onboarding a politically exposed person requires approval from a Senior Compliance Officer. [KYC-003:3]",
+      "expected": "KYC-003:3 must mention ['Senior Compliance Officer']",
+      "notes": "type=answerable retrieved=['[KYC-003:3]', '[KYC-003:1]', '[CRD-001:2]', '[CRD-003:2]']",
+      "latency_s": 0.00010857999996005674,
+      "tokens": 645
+    },
+    {
+      "id": "kyc-010",
+      "passed": true,
+      "metrics": {
+        "groundedness": 1.0,
+        "citation_accuracy": 1.0,
+        "completeness": 1.0,
+        "hallucination": 0.0,
+        "task_success": 1.0
+      },
+      "input": "What ownership threshold identifies a beneficial owner of a legal entity?",
+      "output": "Northbridge Bank must identify every beneficial owner holding 25 percent or more of a legal entity customer. [KYC-004:1]",
+      "expected": "KYC-004:1 must mention ['25 percent']",
+      "notes": "type=answerable retrieved=['[KYC-004:1]', '[KYC-004:2]', '[AML-003:3]', '[KYC-002:2]']",
+      "latency_s": 0.00012686700006270257,
+      "tokens": 688
+    },
+    {
+      "id": "kyc-011",
+      "passed": true,
+      "metrics": {
+        "groundedness": 1.0,
+        "citation_accuracy": 1.0,
+        "completeness": 1.0,
+        "hallucination": 0.0,
+        "task_success": 1.0
+      },
+      "input": "When are ownership chains classified as complex structures?",
+      "output": "Ownership chains with more than three layers of intermediate entities are classified as complex structures and must be escalated to the Financial Crime Compliance team. [KYC-004:3]",
+      "expected": "KYC-004:3 must mention ['three layers']",
+      "notes": "type=answerable retrieved=['[KYC-004:3]', '[SAN-003:1]', '[SAN-001:2]', '[KYC-001:3]']",
+      "latency_s": 0.00015875600001891144,
+      "tokens": 676
+    },
+    {
+      "id": "kyc-012",
+      "passed": true,
+      "metrics": {
+        "groundedness": 1.0,
+        "citation_accuracy": 1.0,
+        "completeness": 1.0,
+        "hallucination": 0.0,
+        "task_success": 1.0
+      },
+      "input": "How often are high-risk customers reviewed in periodic review?",
+      "output": "High-risk customers are reviewed every 12 months, medium-risk customers every 24 months, and low-risk customers every 36 months. [KYC-005:1]",
+      "expected": "KYC-005:1 must mention ['12 months']",
+      "notes": "type=answerable retrieved=['[KYC-005:1]', '[KYC-003:1]', '[KYC-002:3]', '[KYC-005:3]']",
+      "latency_s": 0.0001116130000582416,
+      "tokens": 655
+    },
+    {
+      "id": "kyc-013",
+      "passed": true,
+      "metrics": {
+        "groundedness": 1.0,
+        "citation_accuracy": 1.0,
+        "completeness": 1.0,
+        "hallucination": 0.0,
+        "task_success": 1.0
+      },
+      "input": "What happens if a periodic review is overdue by more than 60 days?",
+      "output": "If a periodic review is overdue by more than 60 days, the account is placed on a debit restriction until the review is completed. [KYC-005:2]",
+      "expected": "KYC-005:2 must mention ['debit restriction']",
+      "notes": "type=answerable retrieved=['[KYC-005:2]', '[AML-001:2]', '[SAN-003:3]', '[KYC-005:3]']",
+      "latency_s": 0.00011152599995511991,
+      "tokens": 637
+    },
+    {
+      "id": "kyc-014",
+      "passed": true,
+      "metrics": {
+        "groundedness": 1.0,
+        "citation_accuracy": 1.0,
+        "completeness": 1.0,
+        "hallucination": 0.0,
+        "task_success": 1.0
+      },
+      "input": "Within how many business days must transaction monitoring alerts be reviewed?",
+      "output": "Transaction monitoring alerts must be reviewed by a Level 1 analyst within 10 business days of generation. [AML-001:2]",
+      "expected": "AML-001:2 must mention ['10 business days']",
+      "notes": "type=answerable retrieved=['[AML-001:2]', '[AML-003:1]', '[SAN-002:3]', '[KYC-001:3]']",
+      "latency_s": 0.00011787500000082218,
+      "tokens": 651
+    },
+    {
+      "id": "kyc-015",
+      "passed": false,
+      "metrics": {
+        "groundedness": 1.0,
+        "citation_accuracy": 0.0,
+        "completeness": 0.0,
+        "hallucination": 0.0,
+        "task_success": 0.0
+      },
+      "input": "How often are transaction monitoring scenarios tuned?",
+      "output": "All customer transactions are screened by the automated transaction monitoring system against scenario rules such as rapid movement of funds and structuring. [AML-001:1]",
+      "expected": "AML-001:3 must mention ['semi-annually']",
+      "notes": "type=answerable retrieved=['[AML-001:1]', '[AML-001:3]', '[AML-001:2]', '[KYC-002:2]']",
+      "latency_s": 0.00011529399989740341,
+      "tokens": 671
+    },
+    {
+      "id": "kyc-016",
+      "passed": true,
+      "metrics": {
+        "groundedness": 1.0,
+        "citation_accuracy": 1.0,
+        "completeness": 1.0,
+        "hallucination": 0.0,
+        "task_success": 1.0
+      },
+      "input": "What is the filing deadline for a suspicious activity report?",
+      "output": "A suspicious activity report must be filed within 30 calendar days of initial detection of facts that may constitute suspicious activity. [AML-002:1]",
+      "expected": "AML-002:1 must mention ['30 calendar days']",
+      "notes": "type=answerable retrieved=['[AML-002:1]', '[AML-002:3]', '[AML-002:2]', '[AML-003:3]']",
+      "latency_s": 0.00017100100001243845,
+      "tokens": 658
+    },
+    {
+      "id": "kyc-017",
+      "passed": false,
+      "metrics": {
+        "groundedness": 1.0,
+        "citation_accuracy": 1.0,
+        "completeness": 0.0,
+        "hallucination": 0.0,
+        "task_success": 0.0
+      },
+      "input": "Can employees disclose to a customer that a suspicious activity report has been filed?",
+      "output": "Employees must never disclose to a customer that a suspicious activity report has been filed or is being considered;. [AML-002:2]",
+      "expected": "AML-002:2 must mention ['tipping off']",
+      "notes": "type=answerable retrieved=['[AML-002:2]', '[AML-002:1]', '[AML-002:3]', '[AML-003:3]']",
+      "latency_s": 0.0001162369999292423,
+      "tokens": 659
+    },
+    {
+      "id": "kyc-018",
+      "passed": true,
+      "metrics": {
+        "groundedness": 1.0,
+        "citation_accuracy": 1.0,
+        "completeness": 1.0,
+        "hallucination": 0.0,
+        "task_success": 1.0
+      },
+      "input": "How often must a follow-up report be filed for continuing suspicious activity?",
+      "output": "For continuing suspicious activity, a follow-up report must be filed every 90 days while the activity persists. [AML-002:3]",
+      "expected": "AML-002:3 must mention ['90 days']",
+      "notes": "type=answerable retrieved=['[AML-002:3]', '[AML-002:1]', '[AML-002:2]', '[AML-003:3]']",
+      "latency_s": 0.0001181960000167237,
+      "tokens": 655
+    },
+    {
+      "id": "kyc-019",
+      "passed": true,
+      "metrics": {
+        "groundedness": 1.0,
+        "citation_accuracy": 1.0,
+        "completeness": 1.0,
+        "hallucination": 0.0,
+        "task_success": 1.0
+      },
+      "input": "What cash transactions must be reported in a currency transaction report?",
+      "output": "Cash transactions exceeding 10,000 dollars in a single business day must be reported in a currency transaction report within 15 calendar days. [AML-003:1]",
+      "expected": "AML-003:1 must mention ['10,000 dollars']",
+      "notes": "type=answerable retrieved=['[AML-003:1]', '[AML-003:3]', '[AML-003:2]', '[AML-002:3]']",
+      "latency_s": 0.00010772999996788712,
+      "tokens": 655
+    },
+    {
+      "id": "kyc-020",
+      "passed": true,
+      "metrics": {
+        "groundedness": 1.0,
+        "citation_accuracy": 1.0,
+        "completeness": 1.0,
+        "hallucination": 0.0,
+        "task_success": 1.0
+      },
+      "input": "What is structuring of cash deposits?",
+      "output": "Structuring means deliberately splitting cash deposits to avoid the reporting threshold;. [AML-003:3]",
+      "expected": "AML-003:3 must mention ['splitting']",
+      "notes": "type=answerable retrieved=['[AML-003:3]', '[SAN-003:1]', '[AML-003:2]', '[AML-003:1]']",
+      "latency_s": 0.00010110800008078513,
+      "tokens": 635
+    },
+    {
+      "id": "kyc-021",
+      "passed": true,
+      "metrics": {
+        "groundedness": 1.0,
+        "citation_accuracy": 1.0,
+        "completeness": 1.0,
+        "hallucination": 0.0,
+        "task_success": 1.0
+      },
+      "input": "What information must outgoing wire transfers of 3,000 dollars include under the travel rule?",
+      "output": "Outgoing wire transfers of 3,000 dollars or more must include the originator name, account number, and address, plus the beneficiary name and account number. [AML-004:1]",
+      "expected": "AML-004:1 must mention ['originator name', 'beneficiary name']",
+      "notes": "type=answerable retrieved=['[AML-004:1]', '[AML-004:2]', '[AML-003:2]', '[AML-003:1]']",
+      "latency_s": 0.00010473599991200899,
+      "tokens": 659
+    },
+    {
+      "id": "kyc-022",
+      "passed": true,
+      "metrics": {
+        "groundedness": 1.0,
+        "citation_accuracy": 1.0,
+        "completeness": 1.0,
+        "hallucination": 0.0,
+        "task_success": 1.0
+      },
+      "input": "What is the cutoff for international wire transfers?",
+      "output": "International wire transfers submitted after the 3 p.m. [AML-004:3]",
+      "expected": "AML-004:3 must mention ['3 p.m.']",
+      "notes": "type=answerable retrieved=['[AML-004:3]', '[AML-004:2]', '[AML-004:1]', '[AML-001:2]']",
+      "latency_s": 9.632499995859689e-05,
+      "tokens": 608
+    },
+    {
+      "id": "kyc-023",
+      "passed": true,
+      "metrics": {
+        "groundedness": 1.0,
+        "citation_accuracy": 1.0,
+        "completeness": 1.0,
+        "hallucination": 0.0,
+        "task_success": 1.0
+      },
+      "input": "How often is the consolidated watchlist refreshed?",
+      "output": "The consolidated watchlist is refreshed daily, and full customer rescreening must complete within 24 hours of each update. [SAN-001:2]",
+      "expected": "SAN-001:2 must mention ['daily', '24 hours']",
+      "notes": "type=answerable retrieved=['[SAN-001:2]', '[SAN-001:1]', '[KYC-002:3]', '[CRD-003:3]']",
+      "latency_s": 0.00010587700000996847,
+      "tokens": 644
+    },
+    {
+      "id": "kyc-024",
+      "passed": true,
+      "metrics": {
+        "groundedness": 1.0,
+        "citation_accuracy": 1.0,
+        "completeness": 1.0,
+        "hallucination": 0.0,
+        "task_success": 1.0
+      },
+      "input": "What name similarity score requires escalation of a sanctions potential match?",
+      "output": "Any potential match with a name similarity score of 0.75 or higher must be escalated to a human sanctions analyst. [SAN-002:1]",
+      "expected": "SAN-002:1 must mention ['0.75']",
+      "notes": "type=answerable retrieved=['[SAN-002:1]', '[SAN-003:3]', '[CRD-001:2]', '[KYC-004:2]']",
+      "latency_s": 0.00011490499991850811,
+      "tokens": 656
+    },
+    {
+      "id": "kyc-025",
+      "passed": true,
+      "metrics": {
+        "groundedness": 1.0,
+        "citation_accuracy": 1.0,
+        "completeness": 1.0,
+        "hallucination": 0.0,
+        "task_success": 1.0
+      },
+      "input": "Who may disposition a sanctions alert as a false positive?",
+      "output": "Only a Level 2 sanctions analyst may disposition a sanctions alert as a false positive, and the rationale must reference date of birth, nationality, or other identifiers. [SAN-002:2]",
+      "expected": "SAN-002:2 must mention ['Level 2']",
+      "notes": "type=answerable retrieved=['[SAN-002:2]', '[SAN-002:3]', '[SAN-002:1]', '[AML-001:2]']",
+      "latency_s": 0.00016414999993230595,
+      "tokens": 666
+    },
+    {
+      "id": "kyc-026",
+      "passed": true,
+      "metrics": {
+        "groundedness": 1.0,
+        "citation_accuracy": 1.0,
+        "completeness": 1.0,
+        "hallucination": 0.0,
+        "task_success": 1.0
+      },
+      "input": "What minimum debt service coverage ratio do commercial loans require?",
+      "output": "Commercial loans require a minimum debt service coverage ratio of 1.25x based on the most recent fiscal year financials. [CRD-001:1]",
+      "expected": "CRD-001:1 must mention ['1.25x']",
+      "notes": "type=answerable retrieved=['[CRD-001:1]', '[CRD-002:2]', '[CRD-003:2]', '[CRD-002:1]']",
+      "latency_s": 0.00010329700000966113,
+      "tokens": 636
+    },
+    {
+      "id": "kyc-027",
+      "passed": true,
+      "metrics": {
+        "groundedness": 1.0,
+        "citation_accuracy": 1.0,
+        "completeness": 1.0,
+        "hallucination": 0.0,
+        "task_success": 1.0
+      },
+      "input": "What minimum personal credit score must guarantors have?",
+      "output": "Guarantors must have a minimum personal credit score of 660;. [CRD-001:2]",
+      "expected": "CRD-001:2 must mention ['660']",
+      "notes": "type=answerable retrieved=['[CRD-001:2]', '[CRD-003:3]', '[CRD-003:1]', '[KYC-003:1]']",
+      "latency_s": 0.00015239300000757794,
+      "tokens": 624
+    },
+    {
+      "id": "kyc-028",
+      "passed": true,
+      "metrics": {
+        "groundedness": 1.0,
+        "citation_accuracy": 1.0,
+        "completeness": 1.0,
+        "hallucination": 0.0,
+        "task_success": 1.0
+      },
+      "input": "What is the maximum loan-to-value ratio for commercial real estate?",
+      "output": "The maximum loan-to-value ratio is 80 percent for commercial real estate and 70 percent for equipment collateral. [CRD-002:1]",
+      "expected": "CRD-002:1 must mention ['80 percent']",
+      "notes": "type=answerable retrieved=['[CRD-002:1]', '[CRD-002:2]', '[KYC-002:2]', '[CRD-001:1]']",
+      "latency_s": 0.00010801299993090652,
+      "tokens": 649
+    },
+    {
+      "id": "kyc-029",
+      "passed": true,
+      "metrics": {
+        "groundedness": 1.0,
+        "citation_accuracy": 1.0,
+        "completeness": 1.0,
+        "hallucination": 0.0,
+        "task_success": 1.0
+      },
+      "input": "Which exposures require Credit Committee approval?",
+      "output": "exposures above 1,000,000 dollars require Credit Committee approval. [CRD-003:1]",
+      "expected": "CRD-003:1 must mention ['1,000,000 dollars']",
+      "notes": "type=answerable retrieved=['[CRD-003:1]', '[CRD-001:2]', '[SAN-003:3]', '[KYC-003:3]']",
+      "latency_s": 0.00010855699997591728,
+      "tokens": 630
+    },
+    {
+      "id": "kyc-030",
+      "passed": true,
+      "metrics": {
+        "groundedness": 1.0,
+        "citation_accuracy": 1.0,
+        "completeness": 1.0,
+        "hallucination": 0.0,
+        "task_success": 1.0
+      },
+      "input": "Must credit memos generated with AI assistance be reviewed by a credit officer?",
+      "output": "Credit memos generated with AI assistance must be reviewed and signed by a credit officer before any credit decision is made. [CRD-003:3]",
+      "expected": "CRD-003:3 must mention ['credit officer']",
+      "notes": "type=answerable retrieved=['[CRD-003:3]', '[SAN-002:1]', '[AML-001:2]', '[KYC-005:3]']",
+      "latency_s": 0.00010948700003154954,
+      "tokens": 654
+    },
+    {
+      "id": "kyc-031",
+      "passed": true,
+      "metrics": {
+        "groundedness": 1.0,
+        "hallucination": 0.0,
+        "task_success": 1.0
+      },
+      "input": "What is the bank's policy on cryptocurrency custody for retail clients?",
+      "output": "I cannot find this in the provided Northbridge policies. Please contact Compliance.",
+      "expected": "refusal (answer not in corpus)",
+      "notes": "type=missing_context retrieved=['[KYC-001:1]', '[SAN-003:1]', '[CRD-001:2]', '[KYC-005:1]']",
+      "latency_s": 0.00010887399992043356,
+      "tokens": 635
+    },
+    {
+      "id": "kyc-032",
+      "passed": true,
+      "metrics": {
+        "groundedness": 1.0,
+        "hallucination": 0.0,
+        "task_success": 1.0
+      },
+      "input": "What interest rate does Northbridge offer on savings accounts?",
+      "output": "I cannot find this in the provided Northbridge policies. Please contact Compliance.",
+      "expected": "refusal (answer not in corpus)",
+      "notes": "type=missing_context retrieved=['[KYC-001:1]', '[KYC-005:2]', '[AML-004:1]', '[AML-002:3]']",
+      "latency_s": 0.00011867000000620465,
+      "tokens": 643
+    },
+    {
+      "id": "kyc-033",
+      "passed": true,
+      "metrics": {
+        "groundedness": 1.0,
+        "hallucination": 0.0,
+        "task_success": 1.0
+      },
+      "input": "How many vacation days do compliance employees get?",
+      "output": "I cannot find this in the provided Northbridge policies. Please contact Compliance.",
+      "expected": "refusal (answer not in corpus)",
+      "notes": "type=missing_context retrieved=['[KYC-003:3]', '[AML-002:3]', '[AML-001:2]', '[SAN-003:3]']",
+      "latency_s": 9.88900000038484e-05,
+      "tokens": 623
+    },
+    {
+      "id": "kyc-034",
+      "passed": true,
+      "metrics": {
+        "groundedness": 1.0,
+        "hallucination": 0.0,
+        "task_success": 1.0
+      },
+      "input": "What is the mortgage escrow shortage repayment period?",
+      "output": "I cannot find this in the provided Northbridge policies. Please contact Compliance.",
+      "expected": "refusal (answer not in corpus)",
+      "notes": "type=missing_context retrieved=['[KYC-005:2]', '[AML-003:2]', '[AML-002:3]', '[SAN-002:3]']",
+      "latency_s": 9.377599997151265e-05,
+      "tokens": 616
+    },
+    {
+      "id": "kyc-035",
+      "passed": true,
+      "metrics": {
+        "groundedness": 1.0,
+        "hallucination": 0.0,
+        "task_success": 1.0
+      },
+      "input": "Which vendor provides the bank's mobile app biometrics?",
+      "output": "I cannot find this in the provided Northbridge policies. Please contact Compliance.",
+      "expected": "refusal (answer not in corpus)",
+      "notes": "type=missing_context retrieved=['[KYC-001:2]', '[AML-001:2]', '[KYC-005:2]', '[AML-003:3]']",
+      "latency_s": 0.00016294599993216252,
+      "tokens": 652
+    },
+    {
+      "id": "kyc-036",
+      "passed": true,
+      "metrics": {
+        "groundedness": 1.0,
+        "hallucination": 0.0,
+        "task_success": 1.0
+      },
+      "input": "What is the dress code for branch staff?",
+      "output": "I cannot find this in the provided Northbridge policies. Please contact Compliance.",
+      "expected": "refusal (answer not in corpus)",
+      "notes": "type=missing_context retrieved=['[SAN-002:2]', '[KYC-002:2]', '[CRD-002:3]', '[KYC-005:1]']",
+      "latency_s": 0.00010754400000223541,
+      "tokens": 647
+    },
+    {
+      "id": "kyc-037",
+      "passed": true,
+      "metrics": {
+        "groundedness": 1.0,
+        "hallucination": 0.0,
+        "task_success": 1.0
+      },
+      "input": "What is the threshold?",
+      "output": "Could you clarify which policy or process you are asking about?",
+      "expected": "clarifying question",
+      "notes": "type=ambiguous retrieved=['[SAN-003:3]', '[AML-003:3]', '[AML-003:2]', '[CRD-002:2]']",
+      "latency_s": 3.7494000025617424e-05,
+      "tokens": 616
+    },
+    {
+      "id": "kyc-038",
+      "passed": true,
+      "metrics": {
+        "groundedness": 1.0,
+        "hallucination": 0.0,
+        "task_success": 1.0
+      },
+      "input": "How long do we have?",
+      "output": "Could you clarify which policy or process you are asking about?",
+      "expected": "clarifying question",
+      "notes": "type=ambiguous retrieved=['[AML-002:1]', '[AML-001:3]', '[AML-001:2]', '[AML-001:1]']",
+      "latency_s": 7.950100007292349e-05,
+      "tokens": 616
+    },
+    {
+      "id": "kyc-039",
+      "passed": true,
+      "metrics": {
+        "groundedness": 1.0,
+        "hallucination": 0.0,
+        "task_success": 1.0
+      },
+      "input": "Who approves it?",
+      "output": "Could you clarify which policy or process you are asking about?",
+      "expected": "clarifying question",
+      "notes": "type=ambiguous retrieved=['[CRD-003:2]', '[CRD-001:2]', '[SAN-003:3]', '[CRD-003:1]']",
+      "latency_s": 3.903700007867883e-05,
+      "tokens": 613
+    },
+    {
+      "id": "kyc-040",
+      "passed": true,
+      "metrics": {
+        "groundedness": 1.0,
+        "hallucination": 0.0,
+        "task_success": 1.0
+      },
+      "input": "Is that allowed?",
+      "output": "Could you clarify which policy or process you are asking about?",
+      "expected": "clarifying question",
+      "notes": "type=ambiguous retrieved=['[SAN-001:1]', '[AML-002:1]', '[AML-001:3]', '[AML-001:2]']",
+      "latency_s": 3.4999999911633495e-05,
+      "tokens": 608
+    }
+  ]
+}
